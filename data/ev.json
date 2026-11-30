@@ -9506,6 +9506,286 @@
    "photos": "사진 8장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
    "corrections": [],
    "seo": "지리자동차 볼보·폴스타·르노코리아 관계와 지커 7X 국내 출시 가격·인도·정비·보조금 — 중국 전기차 집중 해부 지리·지커 편"
+  },
+  {
+   "id": "ev-33",
+   "no": 33,
+   "date": "2026-12-01",
+   "part": "4부 중국 전기차 집중 해부",
+   "title": "휴대폰 회사가 만든 차, 한국에도 올까? 샤오미 편",
+   "dek": "휴대폰과 보조배터리로 먼저 들어온 샤오미, 차는 언제 오고 오면 무엇을 따져야 할까요",
+   "asof": "2026년 11월 기준 (샤오미 발표·국내외 언론 보도, 한국 출시는 아직 회사 공식 발표 없음)",
+   "hook": "샤오미는 이미 우리 곁에 있습니다. 휴대폰, 보조배터리, 로봇청소기. 서울에는 매장도 있습니다. 그런데 정작 요즘 가장 화제인 샤오미 제품, 자동차는 한국에서 살 수 없습니다. 언제쯤 오는지, 오면 무엇을 따져 봐야 하는지 '한국에서 산다면'의 눈으로 짚어 봅니다.",
+   "blocks": [
+    {
+     "h": "매장은 이미 서울에"
+    },
+    {
+     "p": "샤오미는 지난해 6월 서울 여의도 IFC몰에 한국 **첫 오프라인 매장**을 열었습니다. 석 달 뒤에는 구의역 근처에 2호점을 냈습니다."
+    },
+    {
+     "p": "공식 서비스센터도 따로 열었습니다. '싸게 팔고 끝'이 아니라 **써 보고 고치는 곳**부터 깔겠다는 움직임입니다."
+    },
+    {
+     "p": "자동차 회사가 한국에 들어올 때 가장 먼저 묻는 것이 전시장과 정비소입니다. 샤오미는 휴대폰으로 그 길을 먼저 닦고 있는 셈입니다."
+    },
+    {
+     "h": "중국에서는 지금"
+    },
+    {
+     "p": "샤오미가 첫 차 SU7을 내놓은 지 두 해 반이 지났습니다. 올해 3월 19일에는 **새 SU7**이 나왔습니다. 회사는 판매를 연 지 34분 만에 주문 **1만5천 대**를 받았다고 밝혔습니다."
+    },
+    {
+     "p": "값은 테슬라 모델 3보다 낮게 매겼습니다. 해외 언론들은 '테슬라 밑으로 값을 잡았다'고 짚었습니다."
+    },
+    {
+     "p": "9월에는 새 가족 차 **'스카이 노마드'**가 나왔습니다. 엔진이 바퀴를 돌리지 않고 배터리만 채우는 '주행거리 연장형' SUV입니다."
+    },
+    {
+     "p": "10월 한 달 샤오미가 건넨 차는 **5만 대** 남짓, 올해 들어 가장 많았습니다. 그 가운데 절반이 넘는 몫을 이 스카이 노마드가 채웠습니다."
+    },
+    {
+     "chart": {
+      "kind": "donut",
+      "title": "10월 샤오미 인도 가운데 스카이 노마드 몫",
+      "sub": "2026년 10월 · 회사 발표 바탕 보도",
+      "value": 54,
+      "center": "스카이 노마드",
+      "on": "스카이 노마드(주행거리 연장형) 약 2만7천 대",
+      "off": "SU7·YU7 등 순수 전기차",
+      "source": "샤오미 발표 — ChinaEVHome(2026.11.10)·Elektroquatsch(2026.11) 보도, CnEVPost(2026.11.9) 대조"
+     }
+    },
+    {
+     "p": "반대로 SU7·YU7 같은 순수 전기차는 예전만큼 빠르게 늘지 않는다는 분석도 함께 나왔습니다(ArenaEV·오토에볼루션)."
+    },
+    {
+     "gallery": {
+      "title": "샤오미 SU7·YU7, 사진으로 보면",
+      "items": [
+       {
+        "src": "img/ev/ev-33-g1.jpg",
+        "caption": "샤오미 SU7 — 중국 거리에 선 첫 전기 세단",
+        "credit": "JustAnotherCarDesigner · CC0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-33-g2.jpg",
+        "caption": "샤오미 SU7 — 회색 차, 주차장에서",
+        "credit": "JustAnotherCarDesigner · CC0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-33-g3.jpg",
+        "caption": "샤오미 SU7 뒷모습 — 낮게 깔린 세단",
+        "credit": "John kwame westafrica · CC0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-33-g4.jpg",
+        "caption": "샤오미 SU7 울트라 — 전시장의 고성능 모델",
+        "credit": "Daniel Lu · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-33-g5.jpg",
+        "caption": "샤오미 SU7 울트라 — 초록 차, 거리에서",
+        "credit": "SunWenyuan · CC BY 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-33-g6.jpg",
+        "caption": "샤오미 YU7 GT — 옆에서 본 전기 SUV",
+        "credit": "Poprace · CC0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-33-g7.jpg",
+        "caption": "샤오미 YU7 GT 뒷모습 — 전시장에서",
+        "credit": "JustAnotherCarDesigner · CC0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-33-g8.jpg",
+        "caption": "샤오미 YU7 — 거리에서 본 뒷모습",
+        "credit": "Южноуралец · CC BY 4.0 · 위키미디어 공용"
+       }
+      ]
+     }
+    },
+    {
+     "h": "한국보다 유럽이 먼저"
+    },
+    {
+     "p": "샤오미는 **2027년 유럽**에서 차를 팔겠다고 밝혔습니다. 첫 나라는 독일입니다. 지난해 9월 독일 뮌헨에 연구개발 센터를 열었고, 올해 9월에는 독일 큰 판매 그룹 **여덟 곳**과 손을 잡았습니다."
+    },
+    {
+     "p": "한국은 어떨까요. 최근 국내 언론은 샤오미 차가 **2028년** 한국에 오고, 첫 차는 SU7이 될 것이라고 전했습니다(대한경제). 샤오미가 국내에 자동차 상표를 냈다는 보도도 있습니다."
+    },
+    {
+     "p": "다만 **회사가 날짜를 못 박아 발표한 것은 아닙니다.** 지금 확실한 것은 '유럽이 먼저'라는 것 하나입니다."
+    },
+    {
+     "box": {
+      "title": "알아 두면 좋은 것",
+      "text": "한국에서는 지난해 8월부터 새 차를 팔려면 **자동차 사이버보안 인증**을 받아야 합니다. 지난 편 지커 7X도 이 절차 때문에 인도가 늦어졌다는 보도가 있었습니다. 휴대폰·집 가전과 차를 하나로 잇는 것이 장점인 샤오미에게는 더 꼼꼼히 볼 관문입니다."
+     }
+    },
+    {
+     "h": "휴대폰과 차가 하나로, 장점이자 숙제"
+    },
+    {
+     "p": "샤오미는 '사람·차·집'을 하나로 잇는다고 말합니다. 휴대폰에서 보던 지도가 차 화면으로 넘어가고, 차 안에서 집 에어컨을 켜는 식입니다."
+    },
+    {
+     "p": "샤오미 휴대폰과 가전을 쓰는 분에게는 반가운 이야기입니다. 그러나 차가 휴대폰처럼 늘 연결돼 있다는 것은 **위치·이동 기록**이 계속 오간다는 뜻이기도 합니다. 한국에 들어온다면 그 기록이 어디에 저장되는지, 무엇을 끌 수 있는지를 먼저 물어야 합니다."
+    },
+    {
+     "h": "생각해 볼 사고 이야기"
+    },
+    {
+     "p": "지난해 3월 말 중국 고속도로에서 **주행 보조 기능**을 켜고 달리던 SU7이 공사 구간에서 부딪혀 세 사람이 숨졌습니다. 주행 보조 기술을 두고 중국 안에서 큰 논란이 일었습니다."
+    },
+    {
+     "p": "올해 나온 새 SU7은 안전 장비를 보강했다고 밝혔습니다(차이신). 어느 회사 차든 주행 보조는 **운전을 대신해 주는 기능이 아니라 돕는 기능**이라는 점은 같습니다."
+    },
+    {
+     "h": "한국에서는?"
+    },
+    {
+     "p": "아직 들어오지 않았으니 값·보조금·정비망·중고값 모두 **말할 숫자가 없습니다.** 대신 들어온다면 누구와 견줘질지는 그려 볼 수 있습니다."
+    },
+    {
+     "p": "세단 SU7은 테슬라 모델 3, 현대 아이오닉 6, BYD 씰과 같은 자리입니다. SUV YU7은 테슬라 모델 Y, 기아 EV5, 지난 편 지커 7X와 견줘질 것입니다."
+    },
+    {
+     "p": "이 자리의 국산차는 전국에 정비소가 깔려 있고 중고 시세 기록도 촘촘합니다. 샤오미가 한국에서 이기려면 값보다 먼저 **정비와 보증**에서 답을 내놓아야 합니다."
+    },
+    {
+     "box": {
+      "title": "한 줄로 정리하면",
+      "text": "샤오미는 **매장과 서비스센터로 한국에 먼저 와 있고**, 차는 **유럽을 거쳐 오는 길**입니다. 날짜가 정해지기 전까지는 '온다더라'를 '온다'로 듣지 않는 편이 좋습니다."
+     }
+    }
+   ],
+   "cons": [
+    "한국 출시는 **회사 공식 발표가 아직 없습니다.** 2028년은 언론 보도입니다.",
+    "들어와도 처음 몇 해는 **정비 거점과 부품**이 적을 수 있습니다. 새 브랜드는 늘 이 점부터 확인하세요.",
+    "휴대폰·가전과 이어지는 편리함은 그만큼 **데이터가 오간다**는 뜻입니다. 저장 위치와 끌 수 있는 기능을 물어보세요.",
+    "주행 보조는 돕는 기능입니다. 어느 차든 **손과 눈은 운전에** 두어야 합니다.",
+    "이 글은 특정 차를 사라거나 사지 말라는 글이 아닙니다. 들어오는 날 같은 값의 국산·수입차와 **나란히 견줘 보시길** 권합니다."
+   ],
+   "next": "영국 이름 MG는 왜 중국 차가 됐나? 상하이자동차 편",
+   "sources": [
+    {
+     "name": "뉴시스, '갓성비' 샤오미, 韓서 고급화 전략 시동 (2025.6.25)",
+     "url": "https://www.newsis.com/view/NISX20250625_0003227573"
+    },
+    {
+     "name": "SBS Biz, 샤오미 첫 오프라인 스토어, 이달 여의도 IFC몰에 연다 (2025.6)",
+     "url": "https://biz.sbs.co.kr/amp/article/20000239687"
+    },
+    {
+     "name": "한국경제, 서울 구의역 샤오미스토어 2호점 (2025.9.29)",
+     "url": "https://www.hankyung.com/article/202509293799g"
+    },
+    {
+     "name": "더팩트, 샤오미, 한국 공식 서비스센터 개점",
+     "url": "https://news.tf.co.kr/read/economy/2254460.htm"
+    },
+    {
+     "name": "CarNewsChina, 2026 Xiaomi SU7 sells 15,000 units in 34 minutes (2026.3.20)",
+     "url": "https://carnewschina.com/2026/03/20/2026-xiaomi-su7-sells-15000-units-in-34-minutes/"
+    },
+    {
+     "name": "The Driven, Xiaomi upgrades SU7, 15,000 orders in 34 minutes (2026.3.24)",
+     "url": "https://thedriven.io/2026/03/24/xiaomi-upgrades-its-best-selling-su7-electric-sedan-receives-15000-orders-in-34-minutes"
+    },
+    {
+     "name": "Electrek, Xiaomi launches next-gen SU7, undercuts Tesla (2026.3.19)",
+     "url": "https://electrek.co/2026/03/19/xiaomi-launches-next-gen-su7-902-km-range-undercuts-tesla/"
+    },
+    {
+     "name": "electrive, Xiaomi keeps price of new SU7 below Tesla (2026.3.20)",
+     "url": "https://www.electrive.com/2026/03/20/approximately-27500-xiaomi-keeps-price-of-new-su7-below-tesla/"
+    },
+    {
+     "name": "CnEVPost, Xiaomi launches Sky Nomad extended-range SUVs (2026.9.7)",
+     "url": "https://cnevpost.com/2026/09/07/xiaomi-launches-sky-nomad-extended-range-suvs/"
+    },
+    {
+     "name": "CarNewsChina, Xiaomi SkyNomad EREV SUV begins deliveries (2026.9.13)",
+     "url": "https://carnewschina.com/2026/09/13/xiaomi-skynomad-erev-suv-begins-deliveries-in-china-ceo-lei-jun-hands-over-keys-to-owners/"
+    },
+    {
+     "name": "CnEVPost, Xiaomi delivers 50,168 cars in October as EREVs account for over half (2026.11.9)",
+     "url": "https://cnevpost.com/2026/11/09/xiaomi-deliveries-oct-2026-erevs-half-total/"
+    },
+    {
+     "name": "ChinaEVHome, Xiaomi Auto delivers 50.1K in October as SkyNomad reaches 27.1K (2026.11.10)",
+     "url": "https://chinaevhome.com/2026/11/10/xiaomi-auto-delivers-50-1k-vehicles-in-october-as-skynomad-reaches-27-1k/"
+    },
+    {
+     "name": "Elektroquatsch, Xiaomi SkyNomad 54 Prozent Oktober-Absatz (2026.11)",
+     "url": "https://www.elektroquatsch.de/artikel/xiaomi-skynomad-54-prozent-oktober-absatz"
+    },
+    {
+     "name": "ArenaEV, Xiaomi found volume in SkyNomad EREVs but sales of YU7 and SU7 are cooling off",
+     "url": "https://www.arenaev.com/xiaomi_found_volume_in_skynomad_erevs_but_sales_of_yu7_and_su7_are_cooling_off-news-6350.php"
+    },
+    {
+     "name": "autoevolution, Xiaomi appears to have run out of steam despite promising SkyNomad sales in October",
+     "url": "https://www.autoevolution.com/news/xiaomi-appears-to-have-run-out-of-steam-despite-promising-skynomad-sales-in-october-278322.html"
+    },
+    {
+     "name": "electrive, Xiaomi inaugurates development centre in Munich (2025.9.26)",
+     "url": "https://www.electrive.com/2025/09/26/xiaomi-inaugurates-development-centre-in-munich"
+    },
+    {
+     "name": "Electrek, Xiaomi officially sets up shop in EU, new design center (2025.9.25)",
+     "url": "https://electrek.co/2025/09/25/xiaomi-officially-sets-up-shop-eu-new-design-center/"
+    },
+    {
+     "name": "CarNewsChina, Xiaomi Auto partners with eight major German dealer groups (2026.9.3)",
+     "url": "https://carnewschina.com/2026/09/03/xiaomi-auto-partners-with-eight-major-german-dealer-groups-for-european-expansion/"
+    },
+    {
+     "name": "Electrek, Xiaomi Auto 2027 Europe, Germany launch with dealer groups (2026.9.3)",
+     "url": "https://electrek.co/2026/09/03/xiaomi-auto-2027-europe-germany-launch-dealer-groups/"
+    },
+    {
+     "name": "대한경제, [신차열전] 내후년 한국 온다는 샤오미 전기차…'첫 차는 SU7' (2026.11.10)",
+     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611101215365880387"
+    },
+    {
+     "name": "KPE뉴스, 샤오미, 국내 전기차 상표권 출원..2028년 한국 진출",
+     "url": "https://kpenews.com/View.aspx?No=4319933"
+    },
+    {
+     "name": "바이라인네트워크, 자동차 보안 의무화 시행 (2025.8.13)",
+     "url": "https://byline.network/2025/08/13-534/"
+    },
+    {
+     "name": "보안뉴스, 국내 자동차 사이버보안 법규 대응 가이드 ①",
+     "url": "https://m.boannews.com/html/detail.html?idx=140057"
+    },
+    {
+     "name": "Xiaomi, Human x Car x Home",
+     "url": "https://www.mi.com/uk/event/2024/human-car-home"
+    },
+    {
+     "name": "Fortune, Xiaomi shares fall after reports of deadly SU7 EV accident (2025.4.1)",
+     "url": "https://fortune.com/asia/2025/04/01/xiaomi-shares-fall-reports-deadly-su7-ev-accident/"
+    },
+    {
+     "name": "CarNewsChina, First fatal accident involving Xiaomi SU7 claims three lives (2025.4.1)",
+     "url": "https://carnewschina.com/2025/04/01/first-fatal-accident-involving-xiaomi-su7-claims-three-lives-on-chinese-highway="
+    },
+    {
+     "name": "Caixin Global, Xiaomi revamps SU7 with safety upgrades after fatal crashes (2026.3.20)",
+     "url": "https://www.caixinglobal.com/2026-03-20/xiaomi-revamps-su7-with-safety-upgrades-after-fatal-crashes-102425437.html"
+    },
+    {
+     "name": "사진: 위키미디어 공용 (각 사진 아래 찍은 사람·라이선스)",
+     "url": "https://commons.wikimedia.org/"
+    }
+   ],
+   "photos": "사진 8장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
+   "corrections": [],
+   "seo": "샤오미 전기차 SU7·YU7 한국 출시 전망(2028년 보도)과 유럽 진출, 스카이 노마드, 사이버보안 인증·데이터·사고 — 중국 전기차 집중 해부 샤오미 편"
   }
  ]
 }
