@@ -205,14 +205,15 @@ def main():
         urls.append((page(f'meal/{d}.html', title, desc, '오늘의 한 끼', body, f'{SITE}/?from=search#food', ld, 'img/food.jpg'), d)); meal_list.append((d, m, no))
     if meal_list:   # 모음 쪽: '오늘 뭐 해 먹지' — 오늘 한 끼를 맨 위에, 아래로 지난 한 끼
         d0, m0, n0 = meal_list[-1]
-        body = ('<h1>오늘 뭐 해 먹지?</h1><p class="date">오늘의 한 끼 · 매일 아침 새 집밥 레시피 · 오마주 매거진</p>'
+        _md = datetime.date.fromisoformat(d0); mdm = f'{_md.month}월 {_md.day}일 {WD[_md.weekday()]}요일'   # 홍보국 요청 6 — 제목에 날짜(인사 카드 모음 쪽처럼)
+        body = (f'<h1>오늘 뭐 해 먹지? {e(mdm)}</h1><p class="date">오늘의 한 끼 · 매일 아침 새 집밥 레시피 · 오마주 매거진</p>'
                 + f'<div class="box green"><b>오늘의 한 끼' + (f' No.{n0}' if n0 > 0 else '') + f' · {kdate(d0)}</b><a href="/meal/{d0}.html" style="color:inherit"><b style="font-size:1.25rem;margin:4px 0">{e(m0["title"])}</b></a>{e(m0.get("lead"))}</div>'
                 + '<span class="sub">재료</span><ul class="chips">' + ''.join(f'<li>{e(t)}</li>' for t in m0.get('ingredients', [])) + '</ul>'
                 + f'<p><a href="/meal/{d0}.html"><b>만드는 법 보기 ›</b></a></p>'
                 + '<span class="sub">지난 한 끼</span><ol>' + ''.join(f'<li><a href="/meal/{d}.html"><b>{e(m["title"])}</b></a><br><small>' + (f'No.{n} · ' if n > 0 else '') + f'{kdate(d)}' + (f' · {e(m.get("sub"))}' if m.get('sub') else '') + '</small></li>' for d, m, n in reversed(meal_list[:-1])) + '</ol>')
         ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': '오늘 뭐 해 먹지 — 오늘의 한 끼 레시피 모음', 'inLanguage': 'ko',
               'hasPart': [{'@type': 'Recipe', 'name': m['title'], 'url': f'{SITE}/meal/{d}.html', 'datePublished': d} for d, m, _ in reversed(meal_list)]}
-        u = page('meal/index.html', '오늘 뭐 해 먹지 — 오늘의 한 끼 집밥 레시피 모음', f'오늘 뭐 해 먹을지 고민될 때, 매일 아침 새로 올라오는 집밥 한 끼. 오늘은 {m0["title"]}.', '오늘의 한 끼', body, f'{SITE}/?from=search#food', ld, 'img/food.jpg', (), d0)
+        u = page('meal/index.html', f'오늘 뭐 해 먹지? {mdm} 1인분 한 그릇 레시피 — {m0["title"]}', f'{mdm} 오늘 뭐 해 먹을지 고민될 때, 매일 아침 새로 올라오는 집밥 한 끼. 오늘은 {m0["title"]}.', '오늘의 한 끼', body, f'{SITE}/?from=search#food', ld, 'img/food.jpg', (), d0)
         urls.append((u, d0)); HUBS.add(u)
     # 오늘의 인사 카드 — 이미지 검색에 걸리게 (대표 2026-10-25). 그림은 daily.yml 이 tools/shorts_cards.mjs 로 떠 둔 greet/img/<날짜>-N.jpg
     WD = '월화수목금토일'
@@ -379,12 +380,12 @@ def main():
         urls.append((page(f'fortune/{d}.html', title, desc, '오늘의 운세', body, f'{SITE}/?from=search#fortune', ld, 'img/fortune.jpg', (), d), d)); fortune_list.append((d, F, md, wd))
     if fortune_list:   # 모음 쪽: 오늘 열두 띠 한 줄씩 맨 위에, 아래로 지난 날짜
         d0, F0, md0, wd0 = fortune_list[-1]
-        body = (f'<h1>오늘의 운세 — 띠별 운세</h1><p class="date">오마주 매거진 · 매일 아침 새 운세 · {kdate(d0)}</p>'
+        body = (f'<h1>{e(md0)} {e(wd0)} 오늘의 띠별 운세</h1><p class="date">오마주 매거진 · 매일 아침 새 운세 · {kdate(d0)}</p>'
                 + f'<div class="box green">{e(md0)} {e(wd0)}, 쥐띠부터 돼지띠까지 오늘 하루의 길잡이. 띠를 눌러 재물·사람·일·조심할 것까지 보세요.</div>'
                 + ''.join(f'<span class="sub">{e(z)}띠</span><p>{e((F0.get(z) or {}).get("total"))} <a href="/fortune/{d0}.html">자세히 ›</a></p>' for z in ORDER if F0.get(z))
                 + '<span class="sub">지난 운세</span><ol>' + ''.join(f'<li><a href="/fortune/{d}.html"><b>{e(md)} {e(wd)} 띠별 운세</b></a></li>' for d, _, md, wd in reversed(fortune_list[:-1])) + '</ol>')
         ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': '오늘의 운세 띠별 모음', 'inLanguage': 'ko'}
-        u = page('fortune/index.html', '오늘의 운세 띠별 — 쥐띠부터 돼지띠까지 매일 새 운세', f'{md0} {wd0} 띠별 오늘의 운세. 매일 아침 새로 올라오는 쥐띠·소띠·호랑이띠·토끼띠·용띠·뱀띠·말띠·양띠·원숭이띠·닭띠·개띠·돼지띠 운세.', '오늘의 운세', body, f'{SITE}/?from=search#fortune', ld, 'img/fortune.jpg', (), d0)
+        u = page('fortune/index.html', f'{md0} {wd0} 오늘의 띠별 운세 — 쥐띠부터 돼지띠까지 열두 띠 한 줄씩', f'{md0} {wd0} 띠별 오늘의 운세. 매일 아침 새로 올라오는 쥐띠·소띠·호랑이띠·토끼띠·용띠·뱀띠·말띠·양띠·원숭이띠·닭띠·개띠·돼지띠 운세.', '오늘의 운세', body, f'{SITE}/?from=search#fortune', ld, 'img/fortune.jpg', (), d0)
         urls.append((u, d0)); HUBS.add(u)
     # 구글 웹 스토리 (홍보국 2026-10-25) — 인사 카드·띠별 운세를 넘겨 보는 세로 화면
     try:
