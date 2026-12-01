@@ -205,7 +205,7 @@ def main():
         urls.append((page(f'meal/{d}.html', title, desc, '오늘의 한 끼', body, f'{SITE}/?from=search#food', ld, 'img/food.jpg'), d)); meal_list.append((d, m, no))
     if meal_list:   # 모음 쪽: '오늘 뭐 해 먹지' — 오늘 한 끼를 맨 위에, 아래로 지난 한 끼
         d0, m0, n0 = meal_list[-1]
-        _md = datetime.date.fromisoformat(d0); mdm = f'{_md.month}월 {_md.day}일 {WD[_md.weekday()]}요일'   # 홍보국 요청 6 — 제목에 날짜(인사 카드 모음 쪽처럼)
+        _md = datetime.date.fromisoformat(d0); mdm = f'{_md.month}월 {_md.day}일 {"월화수목금토일"[_md.weekday()]}요일'   # 홍보국 요청 6 — 제목에 날짜(인사 카드 모음 쪽처럼)
         body = (f'<h1>오늘 뭐 해 먹지? {e(mdm)}</h1><p class="date">오늘의 한 끼 · 매일 아침 새 집밥 레시피 · 오마주 매거진</p>'
                 + f'<div class="box green"><b>오늘의 한 끼' + (f' No.{n0}' if n0 > 0 else '') + f' · {kdate(d0)}</b><a href="/meal/{d0}.html" style="color:inherit"><b style="font-size:1.25rem;margin:4px 0">{e(m0["title"])}</b></a>{e(m0.get("lead"))}</div>'
                 + '<span class="sub">재료</span><ul class="chips">' + ''.join(f'<li>{e(t)}</li>' for t in m0.get('ingredients', [])) + '</ul>'
