@@ -113,7 +113,8 @@ def main():
             desc = (a.get('hook', '') + ' ' + ', '.join(x.get('name', '') for x in a.get('items', [])))[:150]
             ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': a['title'], 'description': desc, 'datePublished': a['date'], 'inLanguage': 'ko', 'image': f'{SITE}/{img}',
                   'author': {'@type': 'Organization', 'name': '오마주 매거진'}, 'publisher': {'@type': 'Organization', 'name': '오마주 매거진', 'logo': {'@type': 'ImageObject', 'url': f'{SITE}/icon-192.png'}}}
-            urls.append((page(f'solo/{a["id"]}.html', a['title'], desc, f'나를 위한 하루 · {nm}', body, f'{SITE}/?from=search#solo-{k}', ld, img), a['date']))
+            ptitle = a['title'] + (f' — {a["topic"]} 체크리스트·주의사항' if k == 'money' and a.get('topic') else '')   # 홍보국 2026-12-02 — 사람들이 치는 낱말('전세 계약 체크리스트')을 제목에
+            urls.append((page(f'solo/{a["id"]}.html', ptitle, desc, f'나를 위한 하루 · {nm}', body, f'{SITE}/?from=search#solo-{k}', ld, img), a['date']))
     # 기획 연재 '전기차 시대' (대표 2026-10-24) — 도표는 검색이 읽을 수 있게 표로, 사진은 출처와 함께
     SD = lambda k: {'then': 'things'}.get(k, k)   # then/ 은 그해 오늘 쪽이 쓰고 있어 '그때 그 물건'은 things/ 에
     for SK, SNAME, SABOUT in (('ev', '전기차 시대', '중국 전기차'), ('ai', 'AI 시대에 살 준비가 되었는가', '생성형 AI'), ('then', '그때 그 물건, 지금은', '추억의 물건'), ('work', '다시, 일', '50대 재취업·자격증'), ('trip', '요즘 여행법', '여행 앱·해외여행 준비')):
