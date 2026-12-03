@@ -10277,6 +10277,259 @@
    "photos": "사진 8장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
    "corrections": [],
    "seo": "체리자동차 KGM 투자(전환사채 7,500만 달러·지분 10% 안팎), 체리 T2X 플랫폼 SE10 렉스턴 후속 SUV 2027년 초 출시, 오모다·제이쿠, 체리 한국 진출 여부 — 중국 전기차 집중 해부 체리 편"
+  },
+  {
+   "id": "ev-36",
+   "no": 36,
+   "date": "2026-12-04",
+   "part": "4부 중국 전기차 집중 해부",
+   "title": "이름은 낯선데 중국 4대 자동차 회사? 창안 편",
+   "dek": "한 해 291만 대를 파는데 한국에선 이름이 낯섭니다. 상표는 이미 출원했고, 사람을 찾는다는 소식이 나왔습니다",
+   "asof": "2026년 11월 기준 (창안 회사 발표, 국내외 언론 보도 — 창안의 한국 출시는 회사 공식 발표 없음)",
+   "hook": "'창안'이라는 이름을 들어 본 분은 많지 않을 겁니다. 그런데 이 회사는 지난해 291만 대 넘게 차를 팔았습니다. 지난 편 체리가 KGM을 통해 들어왔다면, 창안은 자기 이름으로 들어올 채비를 하고 있다는 소식이 나옵니다. 어떤 회사이고, 한국에 온다면 무엇을 따져 봐야 할지 짚어 봅니다.",
+   "blocks": [
+    {
+     "h": "'4대'라는 말, 맞을까"
+    },
+    {
+     "p": "중국에는 나라가 대주주인 큰 자동차 그룹이 여럿 있습니다. 상하이자동차·이치·둥펑과 함께 자주 묶이는 이름이 **창안**입니다."
+    },
+    {
+     "p": "몇 대 회사로 셀지는 기준마다 다릅니다. 다만 분명한 것이 있습니다. 2025년 **7월 29일**, 창안은 중국 중앙정부가 직접 거느리는 자동차 그룹으로 새로 섰습니다. 이치·둥펑에 이어 **세 번째**입니다."
+    },
+    {
+     "h": "총 만들던 곳에서 차 회사로"
+    },
+    {
+     "p": "창안은 뿌리를 **1862년** 상하이의 무기 공장에서 찾습니다. 전쟁 때 충칭으로 옮겨 갔고, 지금도 본사는 **충칭**에 있습니다."
+    },
+    {
+     "p": "승용차 사업은 1980년대 말 일본 스즈키와 손잡으며 시작했습니다. 2001년에는 **포드**와, 2013년부터는 **마쓰다**와 중국에서 합작 회사를 꾸렸습니다."
+    },
+    {
+     "p": "유럽에서 파는 마쓰다의 전기 세단 **6e**도 창안과 함께 만든 차입니다. 마쓰다는 창안을 '중국에서 20년 함께한 동반자'라고 소개합니다."
+    },
+    {
+     "h": "전기차는 세 이름으로"
+    },
+    {
+     "p": "창안은 전기차를 세 이름으로 나눠 팝니다. 값을 낮춘 **치위안**, 해외로 가장 먼저 내보내는 **디팔**, 화웨이·CATL과 함께 만든 고급 브랜드 **아바타**입니다."
+    },
+    {
+     "p": "2025년 한 해 창안은 **291만3천 대**를 팔았습니다. 전기차·플러그인 하이브리드 같은 신에너지차가 **111만 대**, 중국 밖으로 나간 차가 **63만7천 대**였습니다."
+    },
+    {
+     "chart": {
+      "kind": "hbar",
+      "title": "창안, 2025년 한 해 판매",
+      "sub": "회사 발표 · 만 대",
+      "unit": "만 대",
+      "items": [
+       [
+        "전체",
+        291.3,
+        false
+       ],
+       [
+        "신에너지차",
+        111,
+        true
+       ],
+       [
+        "중국 밖",
+        63.7,
+        false
+       ],
+       [
+        "디팔",
+        32.5,
+        false
+       ],
+       [
+        "아바타",
+        12.3,
+        false
+       ]
+      ],
+      "legend": "신에너지차가 전체의 **38%** 안팎(우리가 나눠 계산)입니다. 해외 판매는 다섯 대 중 한 대꼴입니다.",
+      "source": "창안 유럽 뉴스룸 발표(2026.1) · Gasgoo 연간 보고서 보도(2026.4) 대조"
+     }
+    },
+    {
+     "gallery": {
+      "title": "창안의 차, 사진으로 보면",
+      "items": [
+       {
+        "src": "img/ev/ev-36-g1.jpg",
+        "caption": "디팔 S07 — 2025년 독일 IAA 모터쇼, 유럽 무대에 선 전기 SUV",
+        "credit": "Alexander Migl · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-36-g2.jpg",
+        "caption": "디팔 S07 — 인도네시아 모터쇼에 전시된 흰 차",
+        "credit": "Sulthan Naufal · CC BY 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-36-g3.jpg",
+        "caption": "디팔 S07 — 중국 이름은 '선란 S7', 옆에서 본 모습",
+        "credit": "User3204 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-36-g4.jpg",
+        "caption": "아바타 11 — 우즈베키스탄 타슈켄트 길가에서",
+        "credit": "Nikolai Bulykin · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-36-g5.jpg",
+        "caption": "아바타 11 실내 — 앞좌석과 가운데 수납",
+        "credit": "JustAnotherCarDesigner · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-36-g6.jpg",
+        "caption": "창안 UNI-K — 전시장에 선 큰 SUV",
+        "credit": "JustAnotherCarDesigner · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-36-g7.jpg",
+        "caption": "창안 UNI-T — 중국 거리의 흰 차",
+        "credit": "Zotyefan · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-36-g8.jpg",
+        "caption": "디팔 SL03 — 세단의 뒷모습",
+        "credit": "Make Chiffon great again · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-36-g9.jpg",
+        "caption": "창안 CS75 플러스 — 중국에서 오래 팔린 엔진 SUV",
+        "credit": "User3204 · CC BY-SA 4.0 · 위키미디어 공용"
+       }
+      ]
+     }
+    },
+    {
+     "h": "유럽에는 먼저 갔다"
+    },
+    {
+     "p": "창안은 2025년 9월 영국에서 전기 SUV **디팔 S07**을 내놓았습니다. 값은 **3만9,990파운드**부터, 한 번 충전으로 최대 **475km**(유럽 WLTP 기준)를 달린다고 밝혔습니다."
+    },
+    {
+     "p": "영국에서는 판매점 **20곳**으로 시작해 늘려 간다고 했고, 부품 창고와 정비 조직을 따로 꾸렸습니다. 2025년 말에는 태국 라용 공장에서 만든 디팔 차를 처음으로 유럽에 실어 보냈습니다."
+    },
+    {
+     "h": "한국에는 어디까지 왔나"
+    },
+    {
+     "p": "창안 이름의 차는 **아직 한국에서 살 수 없습니다.** 회사의 공식 진출 발표도 없습니다."
+    },
+    {
+     "p": "다만 준비의 흔적은 보입니다. 지난해 디팔의 **S05·S07·E07** 같은 차 이름과 소형 전기차 **루민**의 상표를 한국에 출원했습니다."
+    },
+    {
+     "p": "올가을에는 한국 사업을 이끌 대표급 인물을 찾고 있다는 보도가 나왔습니다. 국내 법인은 아직 세우지 않았고, 큰 딜러사와 손잡는 방안이 거론됩니다."
+    },
+    {
+     "box": {
+      "title": "상표 출원은 무슨 뜻인가요",
+      "text": "한국에서 그 **이름을 쓸 권리를 먼저 잡아 두는** 일입니다. 출원했다고 출시가 정해진 것은 아닙니다. 실제로 팔려면 법인을 세우고, 판매사를 정하고, **인증**을 받고, 정비망을 갖춰야 합니다."
+     }
+    },
+    {
+     "h": "한국에서는?"
+    },
+    {
+     "p": "그래서 지금은 **값·보조금·정비망·중고값**을 따질 차가 없습니다. 이 넷은 들어오는 날 하나씩 확인해야 합니다."
+    },
+    {
+     "p": "디팔 S07이 들어온다면 견줄 차는 분명합니다. 국산은 현대 아이오닉 5·기아 EV5, 수입은 테슬라 모델 Y와 BYD 씨라이언 7입니다."
+    },
+    {
+     "p": "그때 물어볼 것은 셋입니다. **누가 수입하고 누가 고치는지,** 부품은 **한국 창고에서 나오는지,** 화웨이 등 연결 기능이 모으는 **운행 기록은 어디에 저장되는지**입니다."
+    },
+    {
+     "box": {
+      "title": "한 줄로 정리하면",
+      "text": "창안은 **이름은 낯설어도 덩치는 큰** 중국 국유 자동차 그룹입니다. 한국에는 **상표와 사람 찾기**까지 왔고, 차는 아직입니다."
+     }
+    }
+   ],
+   "cons": [
+    "창안의 한국 진출은 **회사 공식 발표가 없습니다.** 상표 출원과 인력 물색은 업계 보도입니다.",
+    "영국 값(3만9,990파운드)을 원화로 바꿔 한국 값을 짐작하지 마세요. 세금·인증·보조금이 달라 실제 값은 출시 때 나옵니다.",
+    "새로 들어오는 브랜드는 처음 몇 해 **정비망이 좁고 중고값이 흔들리기** 쉽습니다. 서비스센터 수와 보증 조건을 먼저 보세요.",
+    "화웨이 기술이 들어간 차라면 **데이터가 어디에 저장되고 무엇을 끌 수 있는지** 물어보세요. 한국에서 새 차를 팔려면 자동차 사이버보안 인증을 받아야 합니다.",
+    "이 글은 특정 차를 사라거나 사지 말라는 글이 아닙니다. 들어오는 날 같은 값의 국산·수입차와 **나란히 견줘 보시길** 권합니다."
+   ],
+   "next": "픽업과 SUV의 회사, 한국에선 왜 조용할까? 장성(GWM) 편",
+   "sources": [
+    {
+     "name": "Changan Europe Newsroom, Changan Automobile achieves record NEV and overseas sales in 2025",
+     "url": "https://newsroom.changaneurope.com/changan-automobile-achieves-record-nev-and-overseas-sales-in-2025-accelerating-global-growth.json"
+    },
+    {
+     "name": "Gasgoo, Changan Automobile 2025 Financial Report: Record Sales and Profit Structure Adjustment",
+     "url": "https://autonews.gasgoo.com/articles/news/changan-automobile-2025-financial-report-record-sales-and-profit-structure-adjustment-2044304447780339713"
+    },
+    {
+     "name": "China Daily, Changan unveiled as centrally owned enterprise (2025.7.29)",
+     "url": "https://www.chinadaily.com.cn/a/202507/29/WS68886b76a310c26fd717c4ce.html"
+    },
+    {
+     "name": "CarNewsChina, Changan forms as a state-owned enterprise (2025.7.29)",
+     "url": "https://carnewschina.com/2025/07/29/changan-forms-as-a-state-owned-enterprise-with-2-75-billion-usd-capital"
+    },
+    {
+     "name": "CarNewsChina, The Big Read: History of Changan (2021.7.25)",
+     "url": "https://carnewschina.com/2021/07/25/the-big-read-history-of-changan/"
+    },
+    {
+     "name": "Xataka, De armas del siglo XIX a un Mazda 6e: así nació Changan",
+     "url": "https://www.xataka.com/movilidad/armas-siglo-xix-a-este-mazda-6e-asi-nacio-changan-compania-que-fabrico-primer-coche-chino-historia"
+    },
+    {
+     "name": "Mazda News Release, Mazda6e world premiere (2025.1.10)",
+     "url": "https://newsroom.mazda.com/en/publicity/release/2025/202501/250110b.html"
+    },
+    {
+     "name": "electrive, Changan Deepal S07 launches in UK from £39,990 (2025.9.18)",
+     "url": "https://www.electrive.com/2025/09/18/changan-deepal-s07-launches-in-uk-from-39990"
+    },
+    {
+     "name": "Auto Express, New Changan Deepal S07 (2025.5.8)",
+     "url": "https://www.autoexpress.co.uk/news/new-changan-deepal-s07"
+    },
+    {
+     "name": "electrive, Changan starts exporting Thai-made EVs to Europe (2026.1.7)",
+     "url": "https://www.electrive.com/es/2026/01/07/changan-starts-exporting-thai-made-evs-to-europe/"
+    },
+    {
+     "name": "아이뉴스24, BYD 다음은 누구… 지커·체리·창안차 등 中 전기차 '2차 러시' (2026.10.21)",
+     "url": "https://m.inews24.com/v/2017005"
+    },
+    {
+     "name": "헤럴드경제, 中 자동차, 기술 앞세워 韓 정조준 [광저우 모터쇼] (2026.11.28)",
+     "url": "https://biz.heraldcorp.com/article/10952142"
+    },
+    {
+     "name": "오토다이어리, 중국 창안, 국내 진출 준비 중 (2025.1.22)",
+     "url": "https://autodiary.kr/2025/01/4288290/"
+    },
+    {
+     "name": "CnEVPost, Changan officially unveils its new EV brand and first model built with Huawei and CATL (2021.8.24)",
+     "url": "https://cnevpost.com/2021/08/24/changan-officially-unveils-its-new-ev-brand-and-first-model-built-with-huawei-and-catl"
+    },
+    {
+     "name": "TechNode, Huawei debuts electric vehicle brand Avatr SUV, tie-up with Changan, CATL (2021.11.16)",
+     "url": "https://technode.com/2021/11/16/huawei-debuts-electric-vehicle-brand-avatr-suv-tie-up-with-changan-catl/"
+    },
+    {
+     "name": "사진: 위키미디어 공용 (각 사진 아래 찍은 사람·라이선스)",
+     "url": "https://commons.wikimedia.org/"
+    }
+   ],
+   "photos": "사진 9장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
+   "corrections": [],
+   "seo": "창안자동차(Changan) 2025년 291만 대·신에너지차 111만 대·해외 63만7천 대, 중앙 국유 자동차 그룹, 디팔(Deepal) S07 영국 출시·475km, 아바타·치위안, 마쓰다 6e, 창안 한국 진출 상표 출원 — 중국 전기차 집중 해부 창안 편"
   }
  ]
 }
