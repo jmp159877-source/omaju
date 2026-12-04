@@ -10530,6 +10530,263 @@
    "photos": "사진 9장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
    "corrections": [],
    "seo": "창안자동차(Changan) 2025년 291만 대·신에너지차 111만 대·해외 63만7천 대, 중앙 국유 자동차 그룹, 디팔(Deepal) S07 영국 출시·475km, 아바타·치위안, 마쓰다 6e, 창안 한국 진출 상표 출원 — 중국 전기차 집중 해부 창안 편"
+  },
+  {
+   "id": "ev-37",
+   "no": 37,
+   "date": "2026-12-05",
+   "part": "4부 중국 전기차 집중 해부",
+   "title": "픽업과 SUV의 회사, 한국에선 왜 조용할까? 장성(GWM) 편",
+   "dek": "한 해 132만 대를 파는 회사의 차가 한국 길에는 없습니다. 첫 수입 계약은 뜻밖에 장난감 회사가 맺었습니다",
+   "asof": "2026년 11월 기준 (장성 회사 발표, 국내외 언론 보도 — 한국 출시 날짜·값은 발표 없음)",
+   "hook": "중국에서 픽업트럭 하면 먼저 나오는 이름이 **장성**, 영어로 GWM입니다. 지난해 132만 대 넘게 팔았고 열 대 중 네 대 가까이를 중국 밖에서 팔았습니다. 그런데 한국 길에서는 이 회사 차를 보기 어렵습니다. 왜 조용했는지, 그리고 올가을 맺어진 첫 수입 계약이 무엇을 뜻하는지 짚어 봅니다.",
+   "blocks": [
+    {
+     "h": "수리 공장에서 픽업 회사로"
+    },
+    {
+     "p": "장성은 **1976년** 허베이성 바오딩의 작은 수리 공장에서 시작했습니다. 1990년 **웨이젠쥔**이 공장을 맡았고, 지금도 회장입니다."
+    },
+    {
+     "p": "이름을 알린 차는 **1996년** 내놓은 픽업 '디어'입니다. 몇 해 만에 중국에서 픽업 하면 장성이 떠오르게 됐고, 2003년 12월 홍콩 증시에 올랐습니다."
+    },
+    {
+     "p": "앞 편의 창안·상하이차가 나라가 대주주인 회사라면, 장성은 **민간 회사**입니다. 정부 그룹과 손잡지 않고 혼자 덩치를 키운 쪽입니다."
+    },
+    {
+     "h": "전기차보다 SUV가 먼저"
+    },
+    {
+     "p": "장성은 차를 다섯 이름으로 나눠 팝니다. 도심형 SUV **하발**, 각진 오프로드 SUV **탱크**, 고급 **웨이**, 전기차 **오라**, 그리고 **장성 픽업**입니다."
+    },
+    {
+     "p": "2025년 한 해 판매는 **132만3,672대**로 회사 최고 기록이었습니다. 중국 밖으로 나간 차가 **50만6,066대**, 전기차·플러그인 하이브리드 같은 신에너지차는 **40만3,653대**였습니다."
+    },
+    {
+     "chart": {
+      "kind": "hbar",
+      "title": "장성, 2025년 이름별 판매",
+      "sub": "회사 발표 · 만 대",
+      "unit": "만 대",
+      "items": [
+       [
+        "하발",
+        75.9,
+        true
+       ],
+       [
+        "탱크",
+        23.3,
+        false
+       ],
+       [
+        "장성 픽업",
+        18.2,
+        false
+       ],
+       [
+        "웨이",
+        10.2,
+        false
+       ],
+       [
+        "오라(전기차)",
+        4.8,
+        false
+       ]
+      ],
+      "legend": "전기차 이름 **오라**는 다섯 가운데 가장 적고, 한 해 전보다 **24%** 줄었습니다. 신에너지차는 전체의 **30%** 남짓(우리가 나눠 계산)입니다.",
+      "source": "Gasgoo 보도(2026.1) · Paul Tan 보도(2026.1.7) 대조"
+     }
+    },
+    {
+     "p": "장성은 전기차로 먼저 이름을 낸 회사가 아니라 **엔진 SUV와 픽업으로 큰 회사**입니다. 전기차는 하이브리드와 함께 조금씩 늘리는 중입니다."
+    },
+    {
+     "gallery": {
+      "title": "장성의 차, 사진으로 보면",
+      "items": [
+       {
+        "src": "img/ev/ev-37-g1.jpg",
+        "caption": "장성 포어 — 회사를 키운 픽업 계보의 요즘 모습",
+        "credit": "RL GNZLZ · CC BY-SA 2.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-37-g2.jpg",
+        "caption": "포어 킹콩 — 짐칸 덮개와 지붕 짐함을 얹은 눈길 위 픽업",
+        "credit": "Throwawayacc222 · CC0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-37-g3.jpg",
+        "caption": "탱크 300 — 카자흐스탄 알마티 길가의 각진 SUV",
+        "credit": "Nikolai Bulykin · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-37-g4.jpg",
+        "caption": "탱크 300 실내 — 둥근 송풍구가 줄지어 선 앞자리",
+        "credit": "Jengtingchen · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-37-g5.jpg",
+        "caption": "하발 H6 — 장성 판매의 맨 앞을 맡아 온 도심형 SUV",
+        "credit": "Zotyefan · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-37-g6.jpg",
+        "caption": "탱크 500 — 전시장에 선 큰 SUV",
+        "credit": "Hdbdp4 · CC BY 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-37-g7.jpg",
+        "caption": "오라 03 — 유럽에서 팔린 전기 해치백의 뒷모습",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-37-g8.jpg",
+        "caption": "오라 03 — 독일 거리 충전기 앞에서",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-37-g9.jpg",
+        "caption": "브라질 이라세마폴리스 공장 — 메르세데스-벤츠가 쓰던 곳을 사들였습니다",
+        "credit": "Governo do Estado de São Paulo · CC BY 2.0 · 위키미디어 공용"
+       }
+      ]
+     }
+    },
+    {
+     "h": "밖에서는 공장째 들어간다"
+    },
+    {
+     "p": "장성은 남의 공장을 사서 들어가는 방식을 자주 씁니다. 태국 라용 공장은 **제너럴모터스**에게서, 브라질 이라세마폴리스 공장은 **메르세데스-벤츠**에게서 사들였습니다."
+    },
+    {
+     "p": "브라질 공장은 2025년 **8월 15일** 차를 만들기 시작했습니다. 한 해 **5만 대**를 만들 수 있고, 첫 차는 하발 H6였습니다."
+    },
+    {
+     "p": "유럽은 쓴맛을 봤습니다. 2021년 오라·웨이로 들어갔지만 많이 팔리지 않아 2024년 뮌헨의 유럽 본부를 닫았습니다. 2025년 유럽 판매는 **3,500대** 안팎이었습니다."
+    },
+    {
+     "p": "그리고 2026년 4월, 두 해 동안 새 차 **10종**을 내놓겠다며 유럽에 다시 들어왔습니다. 맨 앞에 선 차가 소형 전기 SUV **오라 5**입니다."
+    },
+    {
+     "h": "한국에는 장난감 회사가 먼저"
+    },
+    {
+     "p": "장성 차는 **아직 한국에서 살 수 없습니다.** 그런데 올해 처음으로 구체적인 움직임이 나왔습니다."
+    },
+    {
+     "p": "장난감 회사로 알려진 **손오공**이 7월 22일 장성과 협약을 맺고, **9월 2일** 오라 5 수입 계약을 맺었다고 밝혔습니다. 견본 차는 이미 만들었고, 차가 한국에 닿는 대로 인증을 받겠다고 했습니다."
+    },
+    {
+     "p": "반응을 보아 하발·웨이도 차례로 들여오겠다는 계획입니다. 다만 **출시 날짜와 값은 아직 발표되지 않았습니다.**"
+    },
+    {
+     "box": {
+      "title": "오라 5는 어떤 차인가요",
+      "text": "2025년 12월 중국에서 나온 소형 전기 SUV입니다. 중국 값은 **9만9,800~13만3,800위안**, 큰 배터리는 중국 기준(CLTC)으로 한 번 충전에 최대 **580km**를 간다고 밝혔습니다. 한국 기준 주행거리는 인증을 받아야 나옵니다."
+     }
+    },
+    {
+     "h": "한국에서는?"
+    },
+    {
+     "p": "그래서 지금은 **값·보조금·정비망·중고값**을 따질 수 없습니다. 보조금은 한국 인증을 받은 뒤 정부가 매기는 숫자라, 중국 주행거리로 짐작하면 틀리기 쉽습니다."
+    },
+    {
+     "p": "오라 5가 들어온다면 견줄 차는 분명합니다. 국산은 기아 EV3·현대 코나 일렉트릭, 수입은 BYD 아토 3와 테슬라 모델 Y입니다."
+    },
+    {
+     "p": "그때 물어볼 것은 셋입니다. **누가 고치고 부품은 어디서 오는지,** 수입사가 바뀌면 **보증은 누가 지는지,** 차에 붙은 연결 기능이 모으는 **운행 기록은 어디에 저장되는지**입니다."
+    },
+    {
+     "box": {
+      "title": "한 줄로 정리하면",
+      "text": "장성은 **픽업과 SUV로 큰 민간 회사**라 전기차가 주력인 한국 수입 시장에는 늦게 왔습니다. 첫 문은 **오라 5 수입 계약**이고, 차는 아직입니다."
+     }
+    }
+   ],
+   "cons": [
+    "장성의 한국 출시 날짜·값은 **발표되지 않았습니다.** 수입 계약과 인증 계획은 손오공의 발표와 언론 보도입니다.",
+    "중국 값(9만9,800위안부터)을 원화로 바꿔 한국 값을 짐작하지 마세요. 세금·인증·운송·보조금이 달라 실제 값은 출시 때 나옵니다.",
+    "회사 본사가 아니라 **수입사가 들여오는 차**는 정비·부품·보증을 수입사가 맡습니다. 서비스센터 수와 보증 조건을 먼저 확인하세요.",
+    "장성의 전기차 이름 오라는 지난해 판매가 줄었습니다. 새 브랜드는 처음 몇 해 **중고값이 흔들리기** 쉽습니다.",
+    "이 글은 특정 차를 사라거나 사지 말라는 글이 아닙니다. 들어오는 날 같은 값의 국산·수입차와 **나란히 견줘 보시길** 권합니다."
+   ],
+   "next": "엔진이 발전기만 한다? 중국에서 잘 팔리는 '주행거리 연장형' 리오토 편",
+   "sources": [
+    {
+     "name": "Gasgoo, Great Wall Motor posts record full-year sales in 2025 despite Dec. slowdown",
+     "url": "https://autonews.gasgoo.com/articles/market-industry/great-wall-motor-posts-record-full-year-sales-in-2025-despite-dec-slowdown-2007721483185168384"
+    },
+    {
+     "name": "Paul Tan, GWM sells record 1,323,672 cars globally in 2025 (2026.1.7)",
+     "url": "https://paultan.org/2026/01/07/gwm-sells-record-1323672-cars-globally-in-2025-506066-exports-403653-nevs-wey-sales-up-by-86/"
+    },
+    {
+     "name": "CarNewsChina, The Big Read: Story of Great Wall Motor part 1 (2021.9.19)",
+     "url": "https://carnewschina.com/2021/09/19/the-big-read-story-of-great-wall-motor-part-1/"
+    },
+    {
+     "name": "Wikipedia, Great Wall Motor",
+     "url": "https://en.wikipedia.org/wiki/Great_Wall_Motor"
+    },
+    {
+     "name": "CarNewsChina, China's pickup exports roar past 50% as GWM dominates (2026.2.25)",
+     "url": "https://carnewschina.com/2026/02/25/chinas-pickup-exports-roar-past-50-to-five-year-high-as-gwm-dominates-global-push"
+    },
+    {
+     "name": "CnEVPost, GWM Brazil plant begins production (2025.8.16)",
+     "url": "https://cnevpost.com/2025/08/16/gwm-brazil-plant-begins-production/"
+    },
+    {
+     "name": "GWM Global, GWM Signs Definitive Agreement with GM to Purchase Manufacturing Facility in Rayong (2020)",
+     "url": "https://www.gwm-global.com/news/1155959.html"
+    },
+    {
+     "name": "Carscoops, GM's factory sell-off to China's Great Wall Motors continues, this time in Thailand (2020.2)",
+     "url": "https://www.carscoops.com/2020/02/gms-factory-selloff-to-chinas-great-wall-motors-continues-this-time-in-thailand/"
+    },
+    {
+     "name": "GWM Brasil Media Center, GWM inaugura sua primeira fábrica nas Américas, em Iracemápolis (2025.8)",
+     "url": "https://www.gwmmotors.com.br/pt/media-center/news/2025/GWM-inaugura-sua-primeira-f-brica-nas-Am-ricas%2C-em-Iracem-polis--SP-%2C-com-a-presen-a-do-presidente-Lula"
+    },
+    {
+     "name": "Automotive World, Great Wall Motor targets Europe again with 10-model offensive (2026.4)",
+     "url": "https://www.automotiveworld.com/news/great-wall-motor-targets-europe-again-with-10-model-offensive/"
+    },
+    {
+     "name": "TimesLIVE, GWM seeks European comeback with launch of 10 new cars (2026.4.21)",
+     "url": "https://www.timeslive.co.za/motoring/2026-04-21-gwm-seeks-european-comeback-with-launch-of-10-new-cars/"
+    },
+    {
+     "name": "이투데이, 손오공, 中 GWM 손잡고 전기차 시장 진출…소형 전기 SUV '오라 5' 인증 돌입 (2026.9.8)",
+     "url": "https://etoday.co.kr/news/view/2623021"
+    },
+    {
+     "name": "머니투데이, 손오공, 中 장성기차 'ORA 5' 수입 본계약 (2026.9.22)",
+     "url": "https://www.mt.co.kr/stock/2026/09/22/2026092209530124589"
+    },
+    {
+     "name": "뉴스와, 장성자동차 오라 5 국내 진출 추진과 전기·하이브리드 사양 (2026.11.2)",
+     "url": "https://news-wa.com/article/automobiles/new-car/2026/11/02/20261102500092"
+    },
+    {
+     "name": "CarNewsChina, Ora 5 EV crossover from GWM launched in China (2025.12.16)",
+     "url": "https://carnewschina.com/2025/12/16/ora-5-ev-crossover-from-gwm-launched-in-china-for-14160-usd/"
+    },
+    {
+     "name": "Paul Tan, GWM Ora 5 SUV in China — up to 580 km CLTC range (2025.11.17)",
+     "url": "https://paultan.org/2025/11/17/gwm-ora-5-in-china-byd-atto-3-proton-emas-7-rival-up-to-580-km-cltc-range-deepseek-ai-from-rm64k/"
+    },
+    {
+     "name": "사진: 위키미디어 공용 (각 사진 아래 찍은 사람·라이선스)",
+     "url": "https://commons.wikimedia.org/"
+    }
+   ],
+   "photos": "사진 9장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
+   "corrections": [],
+   "seo": "장성자동차(GWM·Great Wall Motor) 2025년 132만3,672대·해외 50만6,066대·신에너지차 40만3,653대, 하발·탱크·웨이·오라·장성 픽업 포어, 브라질 공장, 유럽 재진출 10종, 손오공 오라 5 수입 계약 — 중국 전기차 집중 해부 장성 편"
   }
  ]
 }
