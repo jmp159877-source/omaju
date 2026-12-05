@@ -10787,6 +10787,252 @@
    "photos": "사진 9장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
    "corrections": [],
    "seo": "장성자동차(GWM·Great Wall Motor) 2025년 132만3,672대·해외 50만6,066대·신에너지차 40만3,653대, 하발·탱크·웨이·오라·장성 픽업 포어, 브라질 공장, 유럽 재진출 10종, 손오공 오라 5 수입 계약 — 중국 전기차 집중 해부 장성 편"
+  },
+  {
+   "id": "ev-38",
+   "no": 38,
+   "date": "2026-12-06",
+   "part": "4부 중국 전기차 집중 해부",
+   "title": "엔진이 발전기만 한다? 중국에서 잘 팔리는 '주행거리 연장형' 리오토 편",
+   "dek": "엔진은 달려 있는데 바퀴는 돌리지 않습니다. 이 방식 하나로 큰 회사가 한국에는 아직 한 대도 팔지 않았습니다",
+   "asof": "2026년 12월 기준 (리오토 회사 발표, 국내외 언론 보도 — 한국 판매·수입 계획 발표 없음)",
+   "hook": "주유소에도 들르고 충전기에도 꽂는 차가 있습니다. 그런데 엔진은 바퀴를 한 번도 돌리지 않습니다. 이 '주행거리 연장형' 하나로 중국에서 큰 회사가 **리오토**입니다. 어떤 방식인지, 왜 중국에서 잘 팔렸는지, 한국에서는 어떤지 짚어 봅니다.",
+   "blocks": [
+    {
+     "h": "엔진은 발전기, 바퀴는 모터"
+    },
+    {
+     "p": "주행거리 연장형은 영어로 **EREV**라고 줄여 씁니다. 바퀴는 언제나 전기 모터가 돌립니다."
+    },
+    {
+     "p": "엔진은 바퀴와 이어져 있지 않습니다. 배터리가 줄면 엔진이 돌아 **전기를 만들어** 배터리와 모터에 보냅니다. 차 안에 작은 발전소를 싣고 다니는 셈입니다."
+    },
+    {
+     "p": "그래서 운전하는 느낌은 전기차와 같습니다. 가까운 길은 충전한 전기로만 가고, 먼 길은 기름을 넣어 이어 갑니다."
+    },
+    {
+     "box": {
+      "title": "하이브리드와 무엇이 다른가요",
+      "text": "보통 하이브리드와 플러그인 하이브리드는 **엔진도 바퀴를 돌립니다.** 주행거리 연장형은 엔진이 **전기만 만듭니다.** 배터리가 크고, 충전기에 꽂아 쓰는 것이 기본입니다."
+     }
+    },
+    {
+     "h": "충전 걱정을 엔진으로 지운 회사"
+    },
+    {
+     "p": "리오토는 **2015년** 리샹이 세웠습니다. 처음부터 이 방식을 내세웠고, 큰 SUV에 넉넉한 실내를 얹어 가족 차로 팔았습니다."
+    },
+    {
+     "p": "대표 차 **L9**는 큰 배터리를 단 판에서 전기로만 **350km**, 기름까지 더하면 **1,370km**를 간다고 밝혔습니다. 유럽식 시험(WLTC) 기준이고, 겨울·고속도로에서는 줄어듭니다."
+    },
+    {
+     "p": "충전소가 아직 촘촘하지 않던 중국에서 '전기차는 타고 싶은데 멀리 갈 때가 걱정'인 집에 잘 맞았습니다."
+    },
+    {
+     "chart": {
+      "kind": "bar",
+      "title": "리오토 한 해 인도 대수",
+      "sub": "회사 발표",
+      "unit": "대",
+      "items": [
+       [
+        "2024년",
+        500508,
+        true
+       ],
+       [
+        "2025년",
+        406343,
+        false
+       ],
+       [
+        "2026년 1~11월",
+        367711,
+        false
+       ]
+      ],
+      "source": "리오토 회사 발표 — CnEVPost 2026.12.1, CarNewsChina 2026.1.26, 시킹알파 2025.1 보도 대조"
+     }
+    },
+    {
+     "p": "2024년 **50만 대**를 넘겼다가 2025년 **18.8%** 줄었습니다. 2026년은 11월까지 지난해 같은 때보다 **1.6%** 늘어 겨우 제자리를 찾는 중입니다."
+    },
+    {
+     "gallery": {
+      "title": "리오토의 차, 사진으로 보면",
+      "items": [
+       {
+        "src": "img/ev/ev-38-g1.jpg",
+        "caption": "L9 — 회사를 키운 큰 SUV, 전시장에서",
+        "credit": "SAIC GM sucks · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-38-g2.jpg",
+        "caption": "L9 뒷모습 — 카자흐스탄 알마티 거리",
+        "credit": "Matti Blume · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-38-g3.jpg",
+        "caption": "L6 — 카자흐스탄 아스타나 거리의 중형 SUV",
+        "credit": "Matti Blume · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-38-g4.jpg",
+        "caption": "새 L6 — 쇼핑몰 전시장에 선 2세대",
+        "credit": "JustAnotherCarDesigner · CC0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-38-g5.jpg",
+        "caption": "새 L6 실내 — 운전대 너머 큰 화면 하나",
+        "credit": "JustAnotherCarDesigner · CC0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-38-g6.jpg",
+        "caption": "L7 — 하늘색 차체의 다섯 자리 SUV",
+        "credit": "Quzhouliulian · CC0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-38-g7.jpg",
+        "caption": "MEGA — 순수 전기 미니밴, 전시장에서",
+        "credit": "Zotyefan · CC0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-38-g8.jpg",
+        "caption": "MEGA 뒷모습 — 비 오는 날 거리에서",
+        "credit": "Evnerd · CC0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-38-g9.jpg",
+        "caption": "i8 — 2025년 나온 순수 전기 SUV",
+        "credit": "JustAnotherCarDesigner · CC0 · 위키미디어 공용"
+       }
+      ]
+     }
+    },
+    {
+     "h": "이제는 순수 전기차로"
+    },
+    {
+     "p": "리오토는 엔진 없는 차도 늘리고 있습니다. 미니밴 **MEGA**, SUV **i8**과 **i6**입니다. 지난 11월에는 i6가 한 달 **2만 대**를 넘겨 회사 판매의 **44%**를 넘었습니다."
+    },
+    {
+     "p": "숙제도 있었습니다. 2025년 10월 상하이에서 MEGA 한 대에 불이 난 뒤, 냉각수가 부품을 녹슬게 해 배터리가 과열될 수 있다며 2024년식 **1만1,411대**를 리콜했습니다."
+    },
+    {
+     "box": {
+      "title": "바다 건너는 이제 시작",
+      "text": "2025년 12월 이집트·카자흐스탄·아제르바이잔에 들어갔고, 유럽에는 i6를 '**Li 6**'라는 이름으로 **2027년 1분기** 네덜란드·노르웨이부터 내놓는다고 밝혔습니다."
+     }
+    },
+    {
+     "h": "한국과의 뜻밖의 인연"
+    },
+    {
+     "p": "리오토는 **한국에서 차를 팔지 않습니다.** 수입사도, 출시 계획도 발표된 것이 없습니다."
+    },
+    {
+     "p": "다만 인연은 있습니다. 2021년 리오토는 베이징 순이구에 있던 **베이징현대 첫 공장** 자리를 넘겨받았습니다. 한국 회사가 쓰던 공장 땅에서 이 회사의 차가 나오는 셈입니다."
+    },
+    {
+     "h": "한국에서는?"
+    },
+    {
+     "p": "리오토 차를 한국에서 살 길이 없으니 **값·보조금·정비망·중고값**은 따질 수 없습니다. 들어온다 해도 배출가스·연비 인증부터 새로 받아야 합니다."
+    },
+    {
+     "p": "방식은 먼저 올지 모릅니다. 현대차는 미국에서 **2027년** 산타페 주행거리 연장형을 내놓겠다고 밝혔고, 현대차와 KG모빌리티가 이 방식을 준비한다는 보도도 나왔습니다."
+    },
+    {
+     "p": "그때 물어볼 것은 셋입니다. **집이나 회사에서 충전할 수 있는지,** 엔진이 도는 **소음과 기름값**이 어떤지, 이 방식에 **보조금이 붙는지**입니다. 보조금은 아직 정해지지 않았습니다."
+    },
+    {
+     "box": {
+      "title": "한 줄로 정리하면",
+      "text": "리오토는 **엔진을 발전기로만 쓰는 방식**으로 큰 회사이고, 지금은 순수 전기차로 넘어가는 중입니다. **한국에서는 살 수 없고**, 이 방식은 국산 차로 먼저 만날 가능성이 큽니다."
+     }
+    }
+   ],
+   "cons": [
+    "리오토의 한국 진출은 **발표된 것이 없습니다.** 해외 직구나 병행 수입 차는 정비·부품·보증을 장담하기 어렵습니다.",
+    "주행거리 1,370km는 유럽식 시험(WLTC) 숫자입니다. **추위·고속 주행·짐**에 따라 실제로는 줄어듭니다.",
+    "주행거리 연장형은 충전을 자주 해야 제값을 합니다. 충전을 안 하면 **기름으로 가는 무거운 차**가 됩니다.",
+    "리오토는 2025년 판매가 줄고 MEGA 리콜도 있었습니다. 새 방식·새 브랜드는 처음 몇 해 **중고값이 흔들리기** 쉽습니다.",
+    "이 글은 특정 차를 사라거나 사지 말라는 글이 아닙니다. 들어오는 날 같은 값의 국산·수입차와 **나란히 견줘 보시길** 권합니다."
+   ],
+   "next": "휴대폰처럼 말을 알아듣는 차? 한국에 법인을 세운 샤오펑 편",
+   "sources": [
+    {
+     "name": "Li Auto IR, Fourth Quarter and Full Year 2025 Financial Results (2026.3)",
+     "url": "https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-announces-unaudited-fourth-quarter-and-full-year-4"
+    },
+    {
+     "name": "CarNewsChina, Li Auto to shut 100 stores after 2025 deliveries fall short at 406,000 units (2026.1.26)",
+     "url": "https://carnewschina.com/2026/01/26/li-auto-to-shut-100-stores-in-china-after-2025-deliveries-fall-short-at-406000-units/"
+    },
+    {
+     "name": "Seeking Alpha, Li Auto reports record vehicle deliveries of 500,508 in 2024 (2025.1)",
+     "url": "https://seekingalpha.com/news/4391780-li-auto-delivers-just-over-500k-vehicles-in-2024"
+    },
+    {
+     "name": "China Daily, Li Auto annual deliveries 2024 (2025.1.2)",
+     "url": "https://www.chinadaily.com.cn/a/202501/02/WS67761e88a310f1265a1d8981.html"
+    },
+    {
+     "name": "CnEVPost, Li Auto deliveries Nov 2026 (2026.12.1)",
+     "url": "https://cnevpost.com/2026/12/01/li-auto-deliveries-nov-2026/"
+    },
+    {
+     "name": "CnEVPost, Li Auto Q3 2026 earnings (2026.11.25)",
+     "url": "https://cnevpost.com/2026/11/25/li-auto-q3-2026-earnings/"
+    },
+    {
+     "name": "CarNewsChina, Li Auto i6 to reach Europe as Li 6 in Q1 2027 (2026.10.13)",
+     "url": "https://carnewschina.com/2026/10/13/li-auto-i6-ev-crossover-to-reach-europe-as-li-6-in-q1-2027-with-8-european-languages/"
+    },
+    {
+     "name": "ZigWheels, Li Auto L9 Powertrain Explained (2026.9.16)",
+     "url": "https://www.zigwheels.ae/car-news/li-auto-l9-powertrain-explained-how-the-third-gen-range-extender-works"
+    },
+    {
+     "name": "카앤라이프(위드뉴스), 리오토 L9 1,370km (2026.8.6)",
+     "url": "https://car.withnews.kr/newcar/li-l9-global-erev"
+    },
+    {
+     "name": "CarNewsChina, Li Auto recalls over 11,000 MEGA 2024 models (2025.10.31)",
+     "url": "https://carnewschina.com/2025/10/31/li-auto-recalls-over-11000-mega-2024-models-due-to-potential-battery-thermal-runaway-risk/"
+    },
+    {
+     "name": "Electric-Vehicles.com, Li Auto posts best month since December 2024 as refreshed i6 tops 20,000",
+     "url": "https://eletric-vehicles.com/li/li-auto-posts-best-month-since-december-2024-as-refreshed-i6-tops-20000/"
+    },
+    {
+     "name": "Pandaily, Li Auto Recalls 11,411 MEGA Vehicles",
+     "url": "https://pandaily.com/li-auto-recalls-11-411-mega-vehicles-over"
+    },
+    {
+     "name": "한국경제, EREV의 주도권 싸움, 시작됐다 (2026.4.28)",
+     "url": "https://www.hankyung.com/amp/2026042815411"
+    },
+    {
+     "name": "The Korea Times, Hyundai in final stages of first Beijing plant sale (2021.6.21)",
+     "url": "https://www.koreatimes.co.kr/business/companies/20210621/hyundai-in-final-stages-of-first-beijing-plant-sale"
+    },
+    {
+     "name": "아이뉴스24, 현대차, 전기차 대신 'EREV'로 美 공략 (2026.9.1)",
+     "url": "https://inews24.com/view/2000258"
+    },
+    {
+     "name": "InsideEVs, Hyundai EREV 2027 release (2025.9.18)",
+     "url": "https://insideevs.com/news/772645/hyundai-erev-2027-release/"
+    },
+    {
+     "name": "사진: 위키미디어 공용 (각 사진 아래 찍은 사람·라이선스)",
+     "url": "https://commons.wikimedia.org/"
+    }
+   ],
+   "photos": "사진 9장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
+   "corrections": [],
+   "seo": "리오토(Li Auto·리샹) 주행거리 연장형 EREV, L9 WLTC 1,370km, 2024년 50만508대·2025년 40만6,343대, i6·i8·MEGA 순수 전기차, MEGA 1만1,411대 리콜, 베이징현대 공장, 한국 출시 계획 없음 — 중국 전기차 집중 해부 리오토 편"
   }
  ]
 }
