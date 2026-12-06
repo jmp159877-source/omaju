@@ -11033,6 +11033,290 @@
    "photos": "사진 9장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
    "corrections": [],
    "seo": "리오토(Li Auto·리샹) 주행거리 연장형 EREV, L9 WLTC 1,370km, 2024년 50만508대·2025년 40만6,343대, i6·i8·MEGA 순수 전기차, MEGA 1만1,411대 리콜, 베이징현대 공장, 한국 출시 계획 없음 — 중국 전기차 집중 해부 리오토 편"
+  },
+  {
+   "id": "ev-39",
+   "no": 39,
+   "date": "2026-12-07",
+   "part": "4부 중국 전기차 집중 해부",
+   "title": "휴대폰처럼 말을 알아듣는 차? 한국에 법인을 세운 샤오펑 편",
+   "dek": "휴대폰 사업가가 세운 차 회사가 한국에 법인을 세우고 대표까지 앉혔습니다. 무엇을 들고 올지, 무엇을 물어봐야 할지 짚어 봅니다",
+   "asof": "2026년 12월 기준 (샤오펑 회사 발표, 국내외 언론 보도 — 한국 출시 차종·값·시기 발표 없음)",
+   "hook": "\"노래 바꿔 줘.\" 말 한마디에 차가 알아듣고 음악을 바꿉니다. 휴대폰 사업가가 세운 중국 회사 **샤오펑**이 내세우는 차입니다. 이 회사가 한국에 법인을 세우고 대표까지 앉혔습니다. 무엇을 들고 올지, 살 때 무엇을 물어야 할지 봅니다.",
+   "blocks": [
+    {
+     "h": "휴대폰 사람이 세운 차 회사"
+    },
+    {
+     "p": "샤오펑은 **2014년** 중국 광저우에서 세워진 전기차 회사입니다. 영어 이름은 **엑스펑(XPENG)**이라 한국 법인 이름도 '엑스펑모터스코리아'입니다."
+    },
+    {
+     "p": "회장 허샤오펑은 원래 **휴대폰 인터넷**을 하던 사람입니다. 휴대폰 브라우저 회사 UC웹을 함께 세웠고, 이 회사는 2014년 알리바바에 팔렸습니다."
+    },
+    {
+     "p": "그래서 이 회사는 차를 **움직이는 휴대폰**처럼 만듭니다. 2023년에는 폭스바겐이 약 **7억 달러**를 넣어 지분 **4.99%**를 사고 중국에서 함께 차를 만들기로 했습니다."
+    },
+    {
+     "h": "말로 부리고, 빨리 채우고"
+    },
+    {
+     "p": "샤오펑이 먼저 내세우는 것은 **음성 비서**입니다. 한 번 부르면 '에어컨 좀 낮춰 줘', '노래 바꿔 줘'처럼 이어서 하는 말을 알아듣고, 운전석·조수석 말을 따로 가려 듣는다고 회사는 소개합니다."
+    },
+    {
+     "p": "다만 이것은 **중국어·영어** 이야기입니다. 한국에 들어온다면 한국말을 얼마나 알아듣는지가 첫 번째 시험이 됩니다."
+    },
+    {
+     "p": "둘째는 **충전 속도**입니다. 중형 SUV **G6**의 새 판은 800볼트 설계에 최대 **451kW**로 받아, 배터리 10%에서 80%까지 **12분**이면 된다고 밝혔습니다."
+    },
+    {
+     "p": "이 12분은 유럽의 아주 센 충전기에서 잰 회사 숫자입니다. 충전기 힘이 약하면 그만큼 오래 걸립니다. 유럽식 시험(WLTP) 주행거리는 후륜 롱레인지가 **525km**입니다."
+    },
+    {
+     "chart": {
+      "kind": "bar",
+      "title": "샤오펑 한 해 인도 대수",
+      "sub": "회사 발표",
+      "unit": "대",
+      "items": [
+       [
+        "2024년",
+        190068,
+        false
+       ],
+       [
+        "2025년",
+        429445,
+        true
+       ],
+       [
+        "2026년 1~11월",
+        394645,
+        false
+       ]
+      ],
+      "source": "샤오펑 회사 발표 — CnEVPost 2026.12.1, 클린테크니카 2026.1.2, 샤오펑 IR 2025.1 보도 대조"
+     }
+    },
+    {
+     "p": "2024년 **19만 대**에서 2025년 **42만9천 대**로 한 해 만에 두 배 넘게 늘었습니다. 2026년은 11월까지 지난해 같은 때와 거의 같고, 11월 한 달 **6만41대**로 가장 많이 팔았습니다."
+    },
+    {
+     "gallery": {
+      "title": "샤오펑의 차, 사진으로 보면",
+      "items": [
+       {
+        "src": "img/ev/ev-39-g1.jpg",
+        "caption": "G6 — 한국 출시 후보로 가장 많이 거론되는 중형 SUV",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-39-g2.jpg",
+        "caption": "G6 뒷모습 — 독일 뮌헨 모터쇼(IAA 2025) 바깥 전시",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-39-g3.jpg",
+        "caption": "G9 — 한 급 큰 SUV, 뮌헨 거리 전시에서",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-39-g4.jpg",
+        "caption": "G9 실내 — 운전석 앞과 가운데로 이어진 넓은 화면",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-39-g5.jpg",
+        "caption": "P7+ — 스위스 취리히 자동차 전시회의 전기 세단",
+        "credit": "Alexander Migl · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-39-g6.jpg",
+        "caption": "P7+ 뒷모습 — 가로로 길게 이은 뒷등",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-39-g7.jpg",
+        "caption": "X9 — 큰 전기 미니밴, 뮌헨 모터쇼 바깥 전시",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-39-g8.jpg",
+        "caption": "X9 뒷모습 — 독일 판매점 앞 길가",
+        "credit": "Alexander Migl · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-39-g9.jpg",
+        "caption": "MONA M03 — 매끈한 전기 세단, 전시장에서",
+        "credit": "ArmedCleaner · CC0 · 위키미디어 공용"
+       }
+      ]
+     }
+    },
+    {
+     "h": "한국에는 어디까지 왔나"
+    },
+    {
+     "p": "샤오펑은 **2025년 6월** 한국 법인 엑스펑모터스코리아를 세웠습니다. 처음 뽑은 사람들은 차 **인증**을 맡을 직원이었습니다."
+    },
+    {
+     "p": "2026년 11월 3일에는 한국 대표로 **이만식** 씨를 앉힌다고 발표했습니다. 2003년부터 볼보자동차코리아에서 일한 사람이고, **12월 1일**부터 맡기로 했습니다."
+    },
+    {
+     "p": "회사가 맡긴 숙제는 **판매망과 서비스망**을 세우는 일입니다. 어떤 차를, 언제, 얼마에 팔지는 **아직 발표하지 않았습니다.**"
+    },
+    {
+     "p": "국내 언론들은 후보로 **G6**를 공통으로 꼽습니다. 미니밴 X9, 세단 P7도 이름이 오르내리지만 모두 보도일 뿐 확정은 아닙니다."
+    },
+    {
+     "box": {
+      "title": "바다 건너는 이미 넓게",
+      "text": "샤오펑은 2026년 11월 기준 **83개 나라·지역**에서 차를 판다고 밝혔습니다. 10월 한 달 해외 인도는 **1만3,326대**로 한 해 전보다 **166%** 늘었습니다."
+     }
+    },
+    {
+     "h": "한국에서는?"
+    },
+    {
+     "p": "아직 파는 차가 없으니 **값·보조금·정비망·중고값**은 따질 수 없습니다. 값에 대해 여러 숫자가 돌지만 회사가 밝힌 것은 없습니다."
+    },
+    {
+     "p": "G6가 들어온다면 견줄 차는 분명합니다. 국산은 현대 아이오닉 5·기아 EV5, 수입은 테슬라 모델 Y와 먼저 들어온 중국 차 BYD 씨라이언 7, 지커 7X입니다."
+    },
+    {
+     "p": "보조금은 환경부 **주행거리·인증**을 받은 뒤에야 정해집니다. 해외에서 밝힌 주행거리와 충전 숫자도 한국 인증에서는 달라질 수 있습니다."
+    },
+    {
+     "p": "말을 알아듣는 차는 그만큼 **목소리와 주행 데이터**가 오갑니다. 한국에서는 2025년 8월부터 새 차를 팔려면 **자동차 사이버보안 인증**을 받아야 하니, 이것도 넘어야 할 관문입니다."
+    },
+    {
+     "box": {
+      "title": "한 줄로 정리하면",
+      "text": "샤오펑은 **말로 부리는 차와 빠른 충전**을 앞세운 회사이고, 한국에는 **법인과 대표까지** 세웠습니다. 다만 차·값·서비스망은 아직 아무것도 발표되지 않았습니다."
+     }
+    }
+   ],
+   "cons": [
+    "샤오펑은 한국 출시 차종·값·시기를 **아직 발표하지 않았습니다.** G6 이야기는 언론 보도입니다.",
+    "10→80% **12분**은 유럽의 아주 센 충전기에서 잰 회사 숫자입니다. 쓰시는 충전기에 따라 훨씬 길어질 수 있습니다.",
+    "음성 비서가 **한국말**을 얼마나 알아듣는지는 아직 아무도 모릅니다. 시승할 때 직접 말을 걸어 보세요.",
+    "새 브랜드는 처음 몇 해 **정비 거점·부품·중고값**이 불안하기 쉽습니다. 서비스센터가 어디에 몇 곳 생기는지부터 확인하세요.",
+    "말을 알아듣는 차는 데이터가 오갑니다. **어디에 저장하는지, 끌 수 있는 기능**이 무엇인지 물어보세요.",
+    "이 글은 특정 차를 사라거나 사지 말라는 글이 아닙니다. 들어오는 날 같은 값의 국산·수입차와 **나란히 견줘 보시길** 권합니다."
+   ],
+   "next": "배터리를 3분 만에 갈아 끼운다? 니오 편",
+   "sources": [
+    {
+     "name": "CnEVPost, Xpeng deliveries Nov 2026 (2026.12.1)",
+     "url": "https://cnevpost.com/2026/12/01/xpeng-deliveries-nov-2026/"
+    },
+    {
+     "name": "Investing News(회사 보도자료), XPENG Announces Vehicle Delivery Results for November 2026",
+     "url": "https://investingnews.com/xpeng-announces-vehicle-delivery-results-for-november-2026/"
+    },
+    {
+     "name": "Grafa, Xpeng record November 2026 deliveries 60,041",
+     "url": "https://grafa.com/en/news/united-states/xpeng-record-november-2026-deliveries-60041-vehicles"
+    },
+    {
+     "name": "CleanTechnica, XPENG Sales Rise 126%, from 190,068 to 429,445 (2026.1.2)",
+     "url": "https://cleantechnica.com/2026/01/02/xpeng-sales-rise-126-from-190068-to-429445/"
+    },
+    {
+     "name": "XPENG IR, Vehicle Delivery Results for December and Fourth Quarter 2024",
+     "url": "https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-announces-vehicle-delivery-results-december-and-fourth-2"
+    },
+    {
+     "name": "SMM(metal.com), XPENG's full-year deliveries in 2024 leap 34%",
+     "url": "https://news.metal.com/newscontent/103116214/XPENGs-full-year-deliveries-in-2024-leap-34-year-over-year"
+    },
+    {
+     "name": "CnEVPost, Xpeng plans South Korea entry, appoints former Volvo exec (2026.11.3)",
+     "url": "https://cnevpost.com/2026/11/03/xpeng-plans-south-korea-entry-appoints-former-volvo-exec/"
+    },
+    {
+     "name": "TechNode Global(회사 보도자료), XPENG Appoints Korea Managing Director (2026.11.3)",
+     "url": "https://technode.global/prnasia/xpeng-appoints-korea-managing-director-confirms-plans-to-enter-south-korean-market/"
+    },
+    {
+     "name": "비즈니스워치, 샤오펑 한국 대표 선임 (2026.11.3)",
+     "url": "https://news.bizwatch.co.kr/article/industry/2026/11/03/0008"
+    },
+    {
+     "name": "The Korea Herald, XPeng prepares Korea entry as BYD and Zeekr expand (2026.7)",
+     "url": "https://www.koreaherald.com/article/10813834"
+    },
+    {
+     "name": "더팩트, 中 전기차 '3파전' 되나…샤오펑, 한국 진출 채비 (2026.7.24)",
+     "url": "https://news.tf.co.kr/read/economy/2346271.htm"
+    },
+    {
+     "name": "인사이트, 샤오펑 한국 진출 준비 (2026.7.16)",
+     "url": "https://www.insight.co.kr/news/563237"
+    },
+    {
+     "name": "뉴스와, 엑스펑모터스코리아 대표 선임과 국내 사업 준비 (2026.11.8)",
+     "url": "https://news-wa.com/article/automobiles/new-car/2026/11/08/20261108500041"
+    },
+    {
+     "name": "CEO스코어데일리, 한국법인 '엑스펑모터스코리아' 설립 등기 마쳐 (2025.9.25)",
+     "url": "https://ceoscoredaily.com/page/view/2025092510393016261"
+    },
+    {
+     "name": "Wikipedia, He Xiaopeng",
+     "url": "https://en.wikipedia.org/wiki/He_Xiaopeng"
+    },
+    {
+     "name": "TechCrunch, Alibaba Acquires UCWeb, Maker Of China's Most Popular Mobile Browser (2014)",
+     "url": "https://techcrunch.com/?p=1014749"
+    },
+    {
+     "name": "Yicai Global, UCWeb President He Xiaopeng Resigns to 'Pursue His Dreams'",
+     "url": "https://www2.yicaiglobal.com/news/ucweb-president-he-xiaopeng-resigns-to-pursue-his-dreams"
+    },
+    {
+     "name": "CNBC, Volkswagen buys stake in Xpeng (2023.7.26)",
+     "url": "https://www.cnbc.com/amp/2023/07/26/volkswagen-xpeng-to-develop-two-new-evs-for-china.html"
+    },
+    {
+     "name": "CarNewsChina, Volkswagen invested 700 million USD in XPeng and obtained 4.99% equity (2023.7.26)",
+     "url": "https://carnewschina.com/2023/07/26/volkswagen-invested-700-million-usd-in-xpeng-and-obtained-4-99-equity"
+    },
+    {
+     "name": "XPENG, Xmart OS (음성 비서 소개)",
+     "url": "https://www.xpeng.com/intelligent/xmartos"
+    },
+    {
+     "name": "42how, What is the real value of Xiaopeng's Fully-Voice-Activated In-Car System?",
+     "url": "https://en.42how.com/?p=5124"
+    },
+    {
+     "name": "Autocar, New look and 451kW charging for updated Xpeng G6",
+     "url": "https://www.autocar.co.uk/node/325639"
+    },
+    {
+     "name": "Auto Express, New Xpeng G6 can be almost fully recharged in just 12 minutes",
+     "url": "https://www.autoexpress.co.uk/xpeng/g6/367081/new-xpeng-g6-can-be-almost-fully-recharged-just-12-minutes"
+    },
+    {
+     "name": "electrive, Xpeng G6 Performance: can it do more than just charge fast? (2025.10.16)",
+     "url": "https://www.electrive.com/2025/10/16/xpeng-g6-performance-can-it-do-more-than-just-charge-fast"
+    },
+    {
+     "name": "바이라인네트워크, 자동차 보안 의무화 시행 (2025.8.13)",
+     "url": "https://byline.network/2025/08/13-534/"
+    },
+    {
+     "name": "보안뉴스, 국내 자동차 사이버보안 법규 대응 가이드 ①",
+     "url": "https://m.boannews.com/html/detail.html?idx=140057"
+    },
+    {
+     "name": "사진: 위키미디어 공용 (각 사진 아래 찍은 사람·라이선스)",
+     "url": "https://commons.wikimedia.org/"
+    }
+   ],
+   "photos": "사진 9장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
+   "corrections": [],
+   "seo": "샤오펑(엑스펑·XPENG) 한국 법인 엑스펑모터스코리아 2025년 6월 설립, 이만식 대표 12월 1일, G6 451kW 10→80% 12분·WLTP 525km, 음성 비서, 2024년 19만68대·2025년 42만9,445대·2026년 11월 6만41대, 83개 나라, 폭스바겐 지분 4.99% — 중국 전기차 집중 해부 샤오펑 편"
   }
  ]
 }
