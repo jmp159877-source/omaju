@@ -200,13 +200,13 @@ class Grid:
 
 class End:
     """끝 장면 — 밝은 표지 결 그대로, 주소와 검색어를 크게 (오른쪽 유튜브 단추 자리는 비움)"""
-    def __init__(self, dur):
+    def __init__(self, dur, sub='오늘도 마음은 주니어'):
         self.dur = dur; im = cover(os.path.join(IMG, 'anbu', 'a05.jpg'), W, H, fx=.3).convert('RGBA')
         im.alpha_composite(Image.new('RGBA', (W, H), (6, 30, 52, 120)))
         cx = W // 2 - 40
         lg = Image.open(os.path.join(ROOT, 'logo-light.png')).convert('RGBA'); lg = lg.resize((420, int(420 * lg.height / lg.width)), Image.LANCZOS)
         im.alpha_composite(lg, (cx - lg.width // 2, 300))
-        text(im, (cx, 300 + lg.height + 50), '오늘도 마음은 주니어', F(B, 50), WHITE, sh=160)
+        text(im, (cx, 300 + lg.height + 50), sub, F(B, 50), WHITE, sh=160)
         text(im, (cx, 920), 'omaju.kr', F(K, 150), YEL, sh=180)
         p = chip('네이버·구글에서 "오마주 매거진" 검색', (255, 255, 255, 255), INK, size=42)
         im.alpha_composite(p, (cx - p.width // 2, 1060))
@@ -251,7 +251,7 @@ def from_spec(path, cap):
             out.append(Cover(s.get('dur', 3.2), **kw))
         elif t == 'Series': out.append(Series(s.get('dur', 3.6)))
         elif t == 'Grid': out.append(Grid(s.get('dur', 4.8)))
-        elif t == 'End': out.append(End(s.get('dur', 3.6)))
+        elif t == 'End': out.append(End(s.get('dur', 3.6), s.get('sub', '오늘도 마음은 주니어')))
         elif t == 'Phone':
             out.append(Phone(os.path.join(cap, s['shot']), s.get('dur', 5.5), tuple(s.get('bg', (243, 240, 233))), INK, s['label'], s['l1'], s['l2'], s.get('y1', 1300), hold=s.get('hold', 1.0), y0=s.get('y0', 0)))
     return out
