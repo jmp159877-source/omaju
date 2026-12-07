@@ -152,7 +152,16 @@ def main():
     # 시대 공유 다리 (대표 2026-11-17 "그렇게 해") — 네이버로 날마다 사람이 드는 곳이 인사 카드 쪽뿐이라, 거기서 시대 공유 최신 편으로 건너가게
     def share_block():
         cards = []
-        for SK, SNAME in (('ai', 'AI 시대'), ('ev', '전기차 시대'), ('trip', '요즘 여행법')):
+        for SK, SNAME in (('ev', '중국 전기차 집중 해부'), ('money', '내 돈 내 집'), ('ai', 'AI 시대')):   # 홍보국 2026-12-07 — 쇼츠로 붙는 전기차를 맨 위, 혼자 사는 분 돈 이야기 둘째
+            if SK == 'money':
+                try: ml = [a for a in json.load(open(os.path.join(ROOT, 'data', 'solo.json'), encoding='utf-8')).get('money', []) if a.get('id') and (a.get('date') or '') <= TODAY]
+                except Exception: ml = []
+                if ml:
+                    a = max(ml, key=lambda a: a.get('date') or '')
+                    cards.append(f'<a href="/solo/{a["id"]}.html" style="display:block;text-decoration:none;color:inherit;border:1px solid var(--hair);border-radius:14px;overflow:hidden;margin:0 0 12px">'
+                                 f'<img src="/img/detail_solo-money.jpg" alt="내 돈 내 집" loading="lazy" style="width:100%;aspect-ratio:16/7;object-fit:cover;display:block">'
+                                 f'<span style="display:block;padding:12px 16px 14px"><small style="color:var(--g);font-weight:700">나를 위한 하루 · 내 돈 내 집</small><br><b style="font-size:1.08rem;line-height:1.4">{e(a["title"])}</b></span></a>')
+                continue
             try: lst = [a for a in json.load(open(os.path.join(ROOT, 'data', SK + '.json'), encoding='utf-8')).get('items', []) if a.get('id') and (a.get('date') or '') <= TODAY]
             except Exception: lst = []
             if not lst: continue
@@ -161,8 +170,9 @@ def main():
                          f'<img src="/img/{SK}-tile.jpg" alt="{e(SNAME)}" loading="lazy" style="width:100%;aspect-ratio:16/7;object-fit:cover;display:block">'
                          f'<span style="display:block;padding:12px 16px 14px"><small style="color:var(--g);font-weight:700">{e(SNAME)} · {a["no"]}편</small><br><b style="font-size:1.08rem;line-height:1.4">{e(a["title"])}</b></span></a>')
         if not cards: return ''
-        return ('<div style="margin:26px 0 6px"><span class="sub" style="margin-top:0">카드 고르셨다면, 오늘 읽을거리 하나</span>'
-                '<p class="note" style="margin:0 0 12px">오마주 매거진이 매일 이어 쓰는 시대 공유 연재 — 요즘 세상, 한 편씩 쉽게.</p>' + ''.join(cards) + '</div>')
+        return ('<div style="margin:26px 0 6px"><span class="sub" style="margin-top:0">오늘 아침 오마주 매거진에는</span>'
+                '<p class="note" style="margin:0 0 12px">매일 아침 새로 나오는 무료 매거진 — 혼자라서 더 즐거운 오마주.</p>' + ''.join(cards)
+                + f'<p style="margin:14px 0 0"><a href="{SITE}/?from=search" style="display:block;text-align:center;padding:14px;border-radius:12px;background:#F9E9A8;color:#3A2E00;font-weight:700;text-decoration:none">오늘 호 무료로 펼쳐 보기 ›</a></p></div>')
     SHARE = share_block()
     # 기획 연재 목차 쪽 (대표 2026-10-24: "기획 연재 두 개도 검색되게") — 연재 전체를 한 쪽에 모아 검색이 묶음으로 알아보게
     for SK, SNAME, SDESC in (('ev', '전기차 시대', '중국 전기차가 이미 우리 곁에 왔습니다. 브랜드 해부부터 충전·보험·중고값까지, 50~60대의 눈으로 객관적으로 짚는 오마주 매거진 시대 공유.'),
