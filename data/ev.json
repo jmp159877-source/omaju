@@ -11317,6 +11317,333 @@
    "photos": "사진 9장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
    "corrections": [],
    "seo": "샤오펑(엑스펑·XPENG) 한국 법인 엑스펑모터스코리아 2025년 6월 설립, 이만식 대표 12월 1일, G6 451kW 10→80% 12분·WLTP 525km, 음성 비서, 2024년 19만68대·2025년 42만9,445대·2026년 11월 6만41대, 83개 나라, 폭스바겐 지분 4.99% — 중국 전기차 집중 해부 샤오펑 편"
+  },
+  {
+   "id": "ev-40",
+   "no": 40,
+   "date": "2026-12-08",
+   "part": "4부 중국 전기차 집중 해부",
+   "title": "배터리를 3분 만에 갈아 끼운다? 니오 편",
+   "dek": "충전을 기다리는 대신 배터리를 통째로 바꿔 끼우는 회사가 있습니다. 중국에서는 교환소가 4천 곳을 넘었지만, 한국에는 아직 아무것도 없습니다",
+   "asof": "2026년 12월 기준 (니오 회사 발표, 국내외 언론 보도 — 한국 출시·법인 발표 없음)",
+   "hook": "차가 작은 건물 안으로 들어가고, 사람은 운전석에 앉아 있습니다. 바닥에서 기계가 다 쓴 배터리를 빼고 꽉 찬 배터리를 끼웁니다. 회사 말로는 **3분이 채 안 걸립니다.** 중국 회사 **니오**가 2018년부터 해 온 실험입니다. 이 방식이 무엇인지, 한국에서는 왜 아직 먼 이야기인지 봅니다.",
+   "blocks": [
+    {
+     "h": "충전 대신 '교환'"
+    },
+    {
+     "p": "니오는 **2014년 11월** 중국 상하이에서 세워진 전기차 회사입니다. 영어 이름 NIO를 그대로 읽어 '니오'라 부릅니다."
+    },
+    {
+     "p": "세운 사람 리빈 회장은 2000년 중국의 자동차 정보 사이트 **비트오토**를 세운 사람입니다. 니오는 2018년 9월 미국 뉴욕 증시에 이름을 올렸습니다."
+    },
+    {
+     "p": "이 회사가 남과 다른 점은 하나입니다. 전기차를 **충전하지 않고 배터리를 갈아 끼울 수 있게** 만들었습니다. 첫 교환소는 2018년 5월 중국 선전에 열었습니다."
+    },
+    {
+     "h": "정말 3분일까"
+    },
+    {
+     "p": "2024년에 내놓은 **4세대 교환소**는 한 번 바꾸는 데 **144초**, 곧 2분 24초가 걸린다고 회사는 밝혔습니다. 한 곳에 배터리를 **23개** 넣어 두고 하루 최대 **480번** 바꿀 수 있다고 합니다."
+    },
+    {
+     "p": "다만 이것은 **회사가 밝힌 숫자**입니다. 독일 전기차 매체 일렉트리브는 앞 세대 교환소를 직접 써 봤을 때 대개 **6분 30초~7분**이 걸렸다고 적었습니다. 차를 대고 빼는 시간까지 치면 길어집니다."
+    },
+    {
+     "p": "그래도 충전기 앞에서 기다리는 것과 견주면 훨씬 짧습니다. 중국에서는 교환소가 2026년 11월 기준 **4천 곳**을 넘었습니다."
+    },
+    {
+     "chart": {
+      "kind": "bar",
+      "title": "니오 배터리 교환 누적 횟수 (2026년)",
+      "sub": "회사 발표 · 억 번",
+      "unit": "억 번",
+      "items": [
+       [
+        "2월 6일",
+        1,
+        false
+       ],
+       [
+        "8월 7일",
+        1.2,
+        false
+       ],
+       [
+        "11월 3일",
+        1.3,
+        true
+       ]
+      ],
+      "legend": "1억 번에서 1억3천만 번까지 아홉 달이 채 안 걸렸습니다. 8월부터 석 달 동안은 하루 11만 번 넘게 바꿨다고 회사는 밝혔습니다.",
+      "source": "니오 발표 — CnEVPost 2026.11.3·2026.8.7, Drive Tesla Canada 2026.11.4 보도 대조"
+     }
+    },
+    {
+     "h": "배터리는 '빌려 쓰는' 것"
+    },
+    {
+     "p": "교환이 되려면 배터리가 내 것이 아니어야 편합니다. 그래서 니오는 **2020년 8월** 배터리를 빼고 차만 사는 방식(BaaS)을 내놓았습니다."
+    },
+    {
+     "p": "이렇게 사면 차값이 **7만 위안** 내려가고, 대신 배터리는 다달이 돈을 내고 빌려 씁니다. 큰 배터리로 바꿔 끼우는 것도 이 방식 덕에 됩니다."
+    },
+    {
+     "p": "이 실험 덕에 차도 꾸준히 팔렸습니다. 니오는 지금 이름 셋을 함께 팝니다. 고급형 **니오**, 가족형 **온보**, 작은 차 **파이어플라이**입니다."
+    },
+    {
+     "chart": {
+      "kind": "bar",
+      "title": "니오 그룹 한 해 인도 대수",
+      "sub": "회사 발표 · 니오·온보·파이어플라이 합계",
+      "unit": "대",
+      "items": [
+       [
+        "2024년",
+        221970,
+        false
+       ],
+       [
+        "2025년",
+        326028,
+        true
+       ],
+       [
+        "2026년 1~11월",
+        368870,
+        false
+       ]
+      ],
+      "source": "니오 회사 발표 — CnEVPost 2026.12.1, Grafa 2026.12, 회사 보도자료(나스닥) 2026.1, electrive 2026.1.7 대조"
+     }
+    },
+    {
+     "p": "2026년은 11월까지만 세어도 **36만8,870대**로 지난 한 해를 넘었습니다. 다만 11월 한 달은 **3만4,323대**로 한 해 전보다 조금 줄었습니다."
+    },
+    {
+     "gallery": {
+      "title": "니오의 차와 교환소, 사진으로 보면",
+      "items": [
+       {
+        "src": "img/ev/ev-40-g1.jpg",
+        "caption": "배터리 교환소 — 노르웨이 오슬로, 택시가 교환을 마치고 나오는 자리",
+        "credit": "Premeditated · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-40-g2.jpg",
+        "caption": "ES6 — 니오의 중형 전기 SUV, 전시장에서",
+        "credit": "JustAnotherCarDesigner · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-40-g3.jpg",
+        "caption": "ES6 앞선 판 — 중국 거리에 선 모습",
+        "credit": "Evnerd · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-40-g4.jpg",
+        "caption": "EC6 — ES6를 쿠페처럼 깎은 SUV",
+        "credit": "Jengtingchen · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-40-g5.jpg",
+        "caption": "EC6 뒷모습 — 중국 거리에서",
+        "credit": "Jengtingchen · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-40-g6.jpg",
+        "caption": "ET5 — 중형 전기 세단, 독일 길가에서",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-40-g7.jpg",
+        "caption": "ET5 투어링 — 짐칸을 늘린 왜건, 뒷모습",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-40-g8.jpg",
+        "caption": "ET5 실내 — 세로로 세운 가운데 화면",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-40-g9.jpg",
+        "caption": "ET7 — 한 급 큰 전기 세단",
+        "credit": "Alexander Migl · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-40-g10.jpg",
+        "caption": "니오 하우스 — 오슬로 매장 안 카페 겸 쉼터",
+        "credit": "Premeditated · CC BY-SA 4.0 · 위키미디어 공용"
+       }
+      ]
+     }
+    },
+    {
+     "h": "한국에는 어디까지 왔나"
+    },
+    {
+     "p": "**아직 아무것도 없습니다.** 2026년 12월 7일 기준, 니오가 한국에 법인을 세우거나 차를 팔겠다고 밝힌 회사 발표·보도는 찾지 못했습니다."
+    },
+    {
+     "p": "니오가 바다 건너 처음 간 곳은 **2021년 노르웨이**입니다. 그 뒤 유럽 몇 나라에 이어 2025년 8월에는 싱가포르·우즈베키스탄·코스타리카 진출을 알렸지만, 한국은 이름이 없었습니다."
+    },
+    {
+     "p": "앞서 본 샤오펑이 한국 법인과 대표를 세운 것과 다릅니다. 그래서 이 편은 '사면 어떤가'보다 **'이 방식이 한국에 맞을까'**를 보는 편입니다."
+    },
+    {
+     "box": {
+      "title": "한국에도 '배터리 빌려 쓰기'가 시작됐다",
+      "text": "국토교통부는 2025년 11월 **차와 배터리 주인을 따로 등록하는** 규제 특례를 내줬습니다. 2026년 5월에는 현대차의 **배터리 구독** 실증을 의결해, 수도권 법인 택시 아이오닉 5 **5대**부터 최장 **4년** 시험합니다."
+     }
+    },
+    {
+     "h": "한국에서는?"
+    },
+    {
+     "p": "파는 차가 없으니 **값·보조금·정비망·중고값**은 따질 수 없습니다. 지금 확인할 수 있는 것은 방식 그 자체입니다."
+    },
+    {
+     "p": "교환은 교환소가 있어야 쓸모가 있습니다. 중국은 4천 곳이 넘지만, 한국에는 니오 교환소가 **한 곳도 없습니다.** 들어온다 해도 처음 몇 해는 충전으로 타야 합니다."
+    },
+    {
+     "p": "크기로 견주면 ES6는 국산 아이오닉 5·기아 EV6, 수입 테슬라 모델 Y와 같은 급입니다. 세단 ET5는 아이오닉 6·테슬라 모델 3 쪽입니다."
+    },
+    {
+     "p": "차와 교환소가 늘 데이터를 주고받는 방식입니다. 한국에서는 2025년 8월부터 새 차를 팔려면 **자동차 사이버보안 인증**을 받아야 하니, 들어온다면 이것도 관문입니다."
+    },
+    {
+     "box": {
+      "title": "한 줄로 정리하면",
+      "text": "니오는 **배터리를 갈아 끼우는 차**라는 실험을 중국에서 크게 키운 회사입니다. 다만 한국에는 **차도, 교환소도, 발표도** 아직 없습니다."
+     }
+    }
+   ],
+   "cons": [
+    "니오는 한국 진출을 **발표한 적이 없습니다.** 이 편은 방식을 소개하는 글입니다.",
+    "144초는 **회사가 밝힌 숫자**입니다. 직접 써 본 매체는 앞 세대에서 6~7분이 걸렸다고 적었습니다.",
+    "교환은 **교환소가 가까이 있어야** 쓸모가 있습니다. 교환소가 적은 곳에서는 여느 전기차처럼 충전해야 합니다.",
+    "배터리를 빌려 쓰면 차값은 내려가도 **다달이 내는 돈**이 생깁니다. 오래 타면 모두 얼마인지 따져 봐야 합니다.",
+    "배터리 주인이 따로 있으면 **중고로 팔 때·폐차할 때** 절차가 복잡해질 수 있습니다. 한국 현대차 구독도 이 부분을 따로 손보고 있습니다.",
+    "니오는 2025년 4분기에 처음으로 분기 흑자를 냈지만 **한 해 전체로는 아직 손실**이었습니다. 새 브랜드는 회사 형편도 함께 보시길 권합니다.",
+    "이 글은 특정 차를 사라거나 사지 말라는 글이 아닙니다."
+   ],
+   "next": "스텔란티스와 손잡은 립모터, 유럽에서 먼저 본 것",
+   "sources": [
+    {
+     "name": "CnEVPost, Nio deliveries Nov 2026 (2026.12.1)",
+     "url": "https://cnevpost.com/2026/12/01/nio-deliveries-nov-2026/"
+    },
+    {
+     "name": "Grafa, NIO November 2026 deliveries rise year to date",
+     "url": "https://grafa.com/en/news/united-states/nio-november-2026-deliveries-rise-year-to-date"
+    },
+    {
+     "name": "Nasdaq(회사 보도자료), NIO Inc. Provides December, Fourth Quarter and Full Year 2025 Delivery Update (2026.1)",
+     "url": "https://www.nasdaq.com/press-release/nio-inc-provides-december-fourth-quarter-and-full-year-2025-delivery-update-2026-01"
+    },
+    {
+     "name": "electrive, Nio boosts EV sales to over 325,000 units (2026.1.7)",
+     "url": "https://www.electrive.com/2026/01/07/nio-boosts-electric-vehicle-sales-to-over-325000-units"
+    },
+    {
+     "name": "CnEVPost, Nio battery swaps top 130 million (2026.11.3)",
+     "url": "https://cnevpost.com/2026/11/03/nio-battery-swaps-130-million/"
+    },
+    {
+     "name": "CnEVPost, Nio tops 120 million battery swaps as 4,000th swap station goes live (2026.8.7)",
+     "url": "https://cnevpost.com/2026/08/07/nio-120-million-battery-swaps-4000th-station"
+    },
+    {
+     "name": "Drive Tesla Canada, NIO Reaches 130 Million Battery Swaps (2026.11.4)",
+     "url": "https://driveteslacanada.ca/?p=127306"
+    },
+    {
+     "name": "electrive, Nio launches improved battery swap station in China (2024.6.17)",
+     "url": "https://www.electrive.com/2024/06/17/nio-launches-improved-battery-swap-station-in-china"
+    },
+    {
+     "name": "CleanTechnica, NIO Power Swap Station 4.0 now operational (2024.6.14)",
+     "url": "https://cleantechnica.com/2024/06/14/nio-power-swap-station-4-0-now-operational/"
+    },
+    {
+     "name": "Carscoops, Tesla Once Tested 90-Second Battery Swaps, Nio Scaled It (2026.2)",
+     "url": "https://www.carscoops.com/2026/02/nio-battery-swap-network/"
+    },
+    {
+     "name": "NIO, NIO Launches Battery as a Service (2020.8.20)",
+     "url": "https://www.nio.com/news/nio-launches-battery-service"
+    },
+    {
+     "name": "S&P Global AutoTechInsight, NIO launches battery-as-a-service business in China (2020.8.21)",
+     "url": "https://autotechinsight.spglobal.com/news/5256693/nio-launches-battery-as-a-service-business-in-china"
+    },
+    {
+     "name": "InsideEVs, NIO opens first battery swap station in Shenzhen (2018)",
+     "url": "https://insideevs.com/news/338117/nio-opens-first-battery-swap-station-in-shenzhen/"
+    },
+    {
+     "name": "CarNewsChina, The Big Read: History of Nio (2021.7.18)",
+     "url": "https://carnewschina.com/2021/07/18/automaker-profile-history-of-nio/"
+    },
+    {
+     "name": "Wikipedia, William Li",
+     "url": "https://en.wikipedia.org/wiki/William_Li"
+    },
+    {
+     "name": "CNBC, Nio plans to start delivering cars to Norway in September (2021.5.6)",
+     "url": "https://www.cnbc.com/amp/2021/05/06/nio-plans-to-start-delivering-cars-to-norway-in-september.html"
+    },
+    {
+     "name": "electrive, Nio kündigt Norwegen-Launch für September 2021 an (2021.5.6)",
+     "url": "https://www.electrive.net/2021/05/06/nio-kuendigt-norwegen-launch-fuer-september-2021-an/"
+    },
+    {
+     "name": "CleanTechnica, NIO Enters 3 New Markets with Local Distribution Partners (2025.8.18)",
+     "url": "https://cleantechnica.com/2025/08/18/nio-enters-3-new-markets-with-local-distribution-partners/"
+    },
+    {
+     "name": "Zacks, How Is NIO Expanding Its Global Footprint Beyond China?",
+     "url": "https://www.zacks.com/stock/news/2829071/how-is-nio-expanding-its-global-footprint-beyond-china"
+    },
+    {
+     "name": "디지털데일리, 현대차 배터리 구독 실증 (2026.5.11)",
+     "url": "https://www.ddaily.co.kr/page/view/2026051109530828899"
+    },
+    {
+     "name": "머니투데이, 전기차 살때 배터리는 '구독' (2026.4.29)",
+     "url": "https://www.mt.co.kr/industry/2026/04/29/2026042820113140405"
+    },
+    {
+     "name": "SBS Biz, \"배터리는 빌려 쓰세요\" (2026.5.11)",
+     "url": "https://biz.sbs.co.kr/amp/article/20000309406"
+    },
+    {
+     "name": "머니투데이방송, 현대차 배터리 구독 서비스 확대 (2026.12.2)",
+     "url": "https://news.mtn.co.kr/article/2026120117175317837"
+    },
+    {
+     "name": "electrive, Nio increases sales and cuts losses in 2025 (2026.3.10)",
+     "url": "https://www.electrive.com/2026/03/10/nio-increases-sales-and-cuts-losses-in-2025/"
+    },
+    {
+     "name": "CarNewsChina, Nio reports first ever quarterly profit (2026.3.11)",
+     "url": "https://carnewschina.com/2026/03/11/nio-reports-first-ever-quarterly-profit-aims-for-full-year-profitability-in-2026/"
+    },
+    {
+     "name": "바이라인네트워크, 자동차 보안 의무화 시행 (2025.8.13)",
+     "url": "https://byline.network/2025/08/13-534/"
+    },
+    {
+     "name": "보안뉴스, 국내 자동차 사이버보안 법규 대응 가이드 ①",
+     "url": "https://m.boannews.com/html/detail.html?idx=140057"
+    },
+    {
+     "name": "사진: 위키미디어 공용 (각 사진 아래 찍은 사람·라이선스)",
+     "url": "https://commons.wikimedia.org/"
+    }
+   ],
+   "photos": "사진 10장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
+   "corrections": [],
+   "seo": "니오(NIO·蔚来) 배터리 교환소 4세대 144초·배터리 23개·하루 480번, 중국 교환소 4천 곳 넘음, 누적 교환 1억3천만 번(2026.11.3), BaaS 배터리 구독 2020년 8월 차값 7만 위안 인하, 2024년 22만1,970대·2025년 32만6,028대·2026년 1~11월 36만8,870대, 온보·파이어플라이, 한국 진출 발표 없음, 현대차 배터리 구독 실증 — 중국 전기차 집중 해부 니오 편"
   }
  ]
 }
