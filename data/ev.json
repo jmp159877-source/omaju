@@ -11644,6 +11644,320 @@
    "photos": "사진 10장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
    "corrections": [],
    "seo": "니오(NIO·蔚来) 배터리 교환소 4세대 144초·배터리 23개·하루 480번, 중국 교환소 4천 곳 넘음, 누적 교환 1억3천만 번(2026.11.3), BaaS 배터리 구독 2020년 8월 차값 7만 위안 인하, 2024년 22만1,970대·2025년 32만6,028대·2026년 1~11월 36만8,870대, 온보·파이어플라이, 한국 진출 발표 없음, 현대차 배터리 구독 실증 — 중국 전기차 집중 해부 니오 편"
+  },
+  {
+   "id": "ev-41",
+   "no": 41,
+   "date": "2026-12-09",
+   "part": "4부 중국 전기차 집중 해부",
+   "title": "스텔란티스와 손잡은 립모터, 유럽에서 먼저 본 것",
+   "dek": "푸조·지프를 거느린 스텔란티스가 중국 회사 립모터와 손을 잡았습니다. 유럽에서는 이미 스텔란티스 판매망으로 팔리고, 스페인 공장에서 만들기 시작했습니다. 한국에는 아직 들어오지 않았습니다",
+   "asof": "2026년 12월 기준 (립모터·스텔란티스 발표, 국내외 언론 보도 — 한국 출시 발표 없음)",
+   "hook": "유럽 푸조·오펠 매장 한쪽에 처음 보는 이름의 작은 전기차가 서 있습니다. 중국 회사 **립모터**의 차입니다. 파는 사람은 푸조·지프를 거느린 **스텔란티스**입니다. 서양 큰 회사가 중국 신생 회사의 차를 대신 팔아 주는 일, 유럽에서 먼저 어떻게 됐는지 봅니다.",
+   "blocks": [
+    {
+     "h": "립모터는 어떤 회사"
+    },
+    {
+     "p": "립모터는 **2015년** 중국 항저우에서 세워진 전기차 회사입니다. 영어 이름 Leapmotor를 줄여 '립모터'라 부릅니다."
+    },
+    {
+     "p": "**2022년 9월** 홍콩 증시에 이름을 올렸습니다. 크고 화려한 차보다 **값을 낮춘 차**로 이름을 알렸습니다."
+    },
+    {
+     "p": "판매는 빠르게 늘었습니다. 2025년에는 **59만6,555대**를 팔아 한 해 전의 두 배를 넘겼고, 처음으로 **한 해 흑자**를 냈다고 회사는 밝혔습니다."
+    },
+    {
+     "chart": {
+      "kind": "bar",
+      "title": "립모터 한 해 인도 대수",
+      "sub": "회사 발표 · 중국 안팎 합계",
+      "unit": "대",
+      "items": [
+       [
+        "2024년",
+        293724,
+        false
+       ],
+       [
+        "2025년",
+        596555,
+        true
+       ],
+       [
+        "2026년 1~11월",
+        884489,
+        false
+       ]
+      ],
+      "legend": "2026년은 11월까지만 세어도 88만 대를 넘었습니다. 11월 한 달은 11만1,823대로 한 해 전보다 59% 늘었습니다.",
+      "source": "립모터 발표 — CnEVPost 2026.12.1, Notebookcheck 2026.12, electrive 2026.1.5, Caixin 2026.3.17, Carsifu 2025.1 보도 대조"
+     }
+    },
+    {
+     "h": "스텔란티스가 들어온 방식"
+    },
+    {
+     "p": "**2023년 10월** 스텔란티스는 약 **15억 유로**를 들여 립모터 지분 **약 20%**를 샀습니다. 립모터 이사회 자리 둘도 받았습니다."
+    },
+    {
+     "p": "동시에 둘은 **립모터 인터내셔널**이라는 합작 회사를 세웠습니다. 스텔란티스가 **51%**, 립모터가 49%를 가집니다."
+    },
+    {
+     "p": "이 회사가 **중국 밖에서** 립모터 차를 팔고 만드는 권리를 모두 가집니다. 중국 회사는 차를 만들고, 서양 회사는 파는 길을 내준 셈입니다."
+    },
+    {
+     "box": {
+      "title": "왜 손을 잡았을까",
+      "text": "립모터는 **값싼 전기차 기술**이 있고, 스텔란티스는 유럽 곳곳에 **매장과 정비소**가 있습니다. 서로 없는 것을 채운 거래입니다."
+     }
+    },
+    {
+     "h": "유럽에서 먼저 본 것"
+    },
+    {
+     "p": "**2024년 9월** 립모터 차가 유럽 **13개 나라**에서 주문을 받기 시작했습니다. 첫 차는 작은 도심 차 **T03**과 중형 SUV **C10**입니다."
+    },
+    {
+     "p": "T03은 **1만8,900유로**부터였습니다. 한 번 충전하면 유럽 기준으로 **265km**를 갑니다. 새 매장을 짓지 않고 **스텔란티스 판매점**에서 팔았습니다."
+    },
+    {
+     "p": "반응은 2026년에 크게 왔습니다. 올해 상반기 유럽에서 **5만 대 넘게** 팔려 한 해 전의 **네 배를 넘었습니다.**"
+    },
+    {
+     "p": "중국 밖으로 나간 차는 올해 11월까지 **20만 대**를 넘었다고 회사는 밝혔습니다."
+    },
+    {
+     "h": "유럽에서 만들기 시작"
+    },
+    {
+     "p": "**2026년 10월 16일**, 스텔란티스는 스페인 **사라고사 공장**에서 립모터 **B10** 생산을 시작했다고 밝혔습니다. 유럽에서 만든 첫 립모터 차입니다."
+    },
+    {
+     "p": "같은 공장에서 푸조 208, 오펠 코르사가 나옵니다. 유럽에서 만들면 **중국산에 붙는 관세**를 피할 길이 생깁니다."
+    },
+    {
+     "p": "유럽연합은 2024년 10월부터 중국산 전기차에 관세를 더 붙이고 있습니다. 립모터에는 기본 10%에 **20.7%**가 더 붙습니다."
+    },
+    {
+     "p": "11월에는 오펠과 립모터가 **새 중형 전기 SUV를 함께 만든다**는 계약을 맺었습니다. 사라고사에서 만들어 **2028년**에 내놓을 계획입니다."
+    },
+    {
+     "gallery": {
+      "title": "립모터의 차, 사진으로 보면",
+      "items": [
+       {
+        "src": "img/ev/ev-41-g1.jpg",
+        "caption": "T03 — 유럽에 처음 들어간 작은 도심 차",
+        "credit": "Alexander Migl · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-41-g2.jpg",
+        "caption": "T03 충전 중 — 독일 판매점 시승 차",
+        "credit": "Alexander Migl · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-41-g3.jpg",
+        "caption": "T03 뒷모습 — 경차보다 조금 큰 크기",
+        "credit": "Alexander Migl · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-41-g4.jpg",
+        "caption": "C10 — 2023년 독일 뮌헨 모터쇼에서",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-41-g5.jpg",
+        "caption": "C10 — 길가에 선 중형 전기 SUV",
+        "credit": "Alexander Migl · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-41-g6.jpg",
+        "caption": "C10 뒷모습 — 독일 판매점에서",
+        "credit": "Alexander Migl · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-41-g7.jpg",
+        "caption": "B10 — 스페인 사라고사에서 만들기 시작한 SUV, 2025년 뮌헨 모터쇼",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-41-g8.jpg",
+        "caption": "B10 뒷모습 — 전시장에서",
+        "credit": "Alexander-93 · CC BY-SA 4.0 · 위키미디어 공용"
+       },
+       {
+        "src": "img/ev/ev-41-g9.jpg",
+        "caption": "C16 — 중국에서 파는 6인승 SUV, 중국 거리에서",
+        "credit": "JustAnotherCarDesigner · CC0 · 위키미디어 공용"
+       }
+      ]
+     }
+    },
+    {
+     "h": "한국에는 어디까지 왔나"
+    },
+    {
+     "p": "**아직 팔지 않습니다.** 2026년 12월 8일 기준, 립모터 차를 한국에서 팔겠다는 회사 발표는 찾지 못했습니다."
+    },
+    {
+     "p": "2024년 7월에는 스텔란티스 코리아가 립모터 판매를 **검토한다**는 해외 보도가 있었습니다. 지프·푸조 판매점 가운데 어디서 팔지 살펴본다는 내용이었습니다."
+    },
+    {
+     "p": "하지만 스텔란티스 코리아가 2026년 1월 밝힌 올해 계획에는 푸조 5008 하이브리드, 지프 그랜드 체로키가 있었고 **립모터는 없었습니다.**"
+    },
+    {
+     "h": "한국에서는?"
+    },
+    {
+     "p": "파는 차가 없으니 **값·보조금·정비망·중고값**은 따질 수 없습니다. 지금 확인할 수 있는 것은 유럽에서 보인 방식입니다."
+    },
+    {
+     "p": "들어온다면 길은 유럽과 같을 가능성이 큽니다. 새 회사를 세우지 않고 **이미 있는 지프·푸조 매장과 정비소**를 쓰는 방식입니다. 처음부터 정비소가 있다는 점은 다른 중국 브랜드와 다릅니다."
+    },
+    {
+     "p": "크기로 견주면 T03은 국산 **기아 레이 EV** 쪽입니다. C10·B10은 **아이오닉 5·기아 EV5**, 수입 **테슬라 모델 Y**와 같은 급입니다."
+    },
+    {
+     "p": "한국에서는 2025년 8월부터 새 차를 팔려면 **자동차 사이버보안 인증**을 받아야 합니다. 들어온다면 이것도 넘어야 할 관문입니다."
+    },
+    {
+     "box": {
+      "title": "한 줄로 정리하면",
+      "text": "립모터는 **중국 회사가 만들고 서양 회사가 파는** 길을 유럽에서 먼저 열었습니다. 한국에는 아직 **차도, 발표도** 없습니다."
+     }
+    }
+   ],
+   "cons": [
+    "립모터는 한국 출시를 **발표한 적이 없습니다.** 이 편은 유럽에서 보인 방식을 소개하는 글입니다.",
+    "유럽 판매 숫자는 **집계 기관마다 조금씩 다릅니다.** 그래서 '5만 대 넘게'처럼 넓게 적었습니다.",
+    "합작 회사는 스텔란티스가 이끌지만 **차를 설계하고 만드는 것은 중국 립모터**입니다. 소프트웨어 갱신·부품은 중국 본사에 기대는 부분이 큽니다.",
+    "유럽 관세 덕에 **현지 생산**이 늘고 있지만, 나라마다 무역 규칙이 바뀌면 값과 공급이 함께 흔들릴 수 있습니다.",
+    "립모터가 흑자를 낸 것은 **2025년이 처음**입니다. 새 브랜드는 회사 형편도 함께 보시길 권합니다.",
+    "이 글은 특정 차를 사라거나 사지 말라는 글이 아닙니다."
+   ],
+   "next": "중국 전기차, 한국에서 고를 때 확인할 다섯 가지",
+   "sources": [
+    {
+     "name": "Stellantis 보도자료, Stellantis to become a strategic shareholder of Leapmotor with €1.5 billion investment (2023.10.26)",
+     "url": "https://www.stellantis.com/en/news/press-releases/2023/october/stellantis-to-become-a-strategic-shareholder-of-leapmotor-with-1-5-billion-investment-and-bolster-leapmotor-s-global-electric-vehicle-business"
+    },
+    {
+     "name": "Reuters(Yahoo Finance), Stellantis takes $1.6 billion Leapmotor stake (2023.10.26)",
+     "url": "https://uk.finance.yahoo.com/news/stellantis-buy-stake-worth-1-231611520.html"
+    },
+    {
+     "name": "Stellantis 보도자료, Leapmotor International opens orders in Europe for T03 and C10 (2024.9.30)",
+     "url": "https://www.stellantis.com/en/news/press-releases/2024/september/leapmotor-international-opens-orders-in-europe-for-affordable-high-tech-t03-city-car-and-c10-suv-electric-vehicles"
+    },
+    {
+     "name": "CnEVPost, Leapmotor begins selling C10, T03 EVs in 13 European countries (2024.9.24)",
+     "url": "https://cnevpost.com/2024/09/24/leapmotor-begins-selling-c10-t03-europe/"
+    },
+    {
+     "name": "S&P Global AutoTechInsight, Leapmotor begins sale of C10, T03 in 13 European countries (2024.9)",
+     "url": "https://autotechinsight.spglobal.com/news/5278257/leapmotor-begins-sale-of-c10-t03-ev-models-in-13-european-countries"
+    },
+    {
+     "name": "CnEVPost, Leapmotor deliveries Nov 2026 (2026.12.1)",
+     "url": "https://cnevpost.com/2026/12/01/leapmotor-deliveries-nov-2026/"
+    },
+    {
+     "name": "Notebookcheck, Leapmotor hits 111,823 deliveries in November 2026 (2026.12)",
+     "url": "https://notebookcheck.net/Leapmotor-hits-111-823-deliveries-in-November-2026.1465413.0.html"
+    },
+    {
+     "name": "ChinaEVHome, Leapmotor delivers record 111,823 vehicles in November (2026.12.1)",
+     "url": "https://chinaevhome.com/2026/12/01/leapmotor-delivers-record-111823-vehicles-globally-in-november-up-59-yoy/"
+    },
+    {
+     "name": "electrive(스페인어판), Leapmotor duplica sus ventas en 2025 (2026.1.5)",
+     "url": "https://www.electrive.com/es/2026/01/05/leapmotor-duplica-sus-ventas-en-2025/"
+    },
+    {
+     "name": "Caixin Global, Leapmotor reports first-ever annual profit (2026.3.17)",
+     "url": "https://www.caixinglobal.com/2026-03-17/leapmotor-reports-first-ever-annual-profit-102423956.html"
+    },
+    {
+     "name": "Carsifu, Leapmotor achieves record sales and global expansion in 2024 (2025.1)",
+     "url": "https://www.carsifu.my/news/leapmotor-achieves-record-sales-and-global-expansion-in-2024"
+    },
+    {
+     "name": "CnEVPost, Who is Leapmotor (2023.10.26)",
+     "url": "https://cnevpost.com/2023/10/26/who-is-leapmotor/"
+    },
+    {
+     "name": "CnEVPost, Leapmotor HK IPO trading to begin on Sept 29 (2022.9.20)",
+     "url": "https://cnevpost.com/2022/09/20/leapmotor-hk-ipo-trading-to-begin-on-sept-29/"
+    },
+    {
+     "name": "Wikipedia, Leapmotor",
+     "url": "https://en.wikipedia.org/wiki/Leapmotor"
+    },
+    {
+     "name": "NewMobility News, Leapmotor leaves China's EV start-up pack behind (2026.9.3)",
+     "url": "https://newmobility.news/2026/09/03/leapmotor-leaves-chinas-ev-start-up-pack-behind-and-eu-takes-notice/"
+    },
+    {
+     "name": "ClubAlfa, Leapmotor drives Stellantis growth in Europe with sales up fivefold in six months (2026.7)",
+     "url": "https://www.clubalfa.it/en/leapmotor-drives-stellantis-growth-in-europe-with-sales-up-fivefold-in-six-months-41369"
+    },
+    {
+     "name": "electrive, Stellantis launches production of the Leapmotor B10 in Spain (2026.10.19)",
+     "url": "https://electrive.com/2026/10/19/stellantis-launches-production-of-the-leapmotor-b10-in-spain"
+    },
+    {
+     "name": "Motor1 España, El Leapmotor B10 ya se fabrica en España (2026.10)",
+     "url": "https://es.motor1.com/news/812288/leapmotor-b10-arranca-produccion-zaragoza/"
+    },
+    {
+     "name": "WardsAuto, Stellantis starts building Leapmotor cars in Europe (2026.10.30)",
+     "url": "https://www.wardsauto.com/news/stellantis-starts-building-leapmotor-cars-in-europe/833316/"
+    },
+    {
+     "name": "Reuters(Yahoo Finance), Factbox: EU tariffs on imports of China-made EVs (2026.2.11)",
+     "url": "https://finance.yahoo.com/news/factbox-eu-tariffs-imports-china-115318401.html"
+    },
+    {
+     "name": "유럽연합 집행위원회, EU imposes duties on unfairly subsidised electric vehicles from China (2024.10.30)",
+     "url": "https://cyprus.representation.ec.europa.eu/news/eu-imposes-duties-unfairly-subsidised-electric-vehicles-china-while-discussions-price-undertakings-2024-10-30_en"
+    },
+    {
+     "name": "CnEVPost, Leapmotor, Opel sign deal to develop SUV for 2028 launch (2026.11.20)",
+     "url": "https://cnevpost.com/2026/11/20/leapmotor-opel-deal-develop-suv-2028-launch"
+    },
+    {
+     "name": "electrive, Opel and Leapmotor formalise battery-electric SUV partnership (2026.11.23)",
+     "url": "https://electrive.com/2026/11/23/opel-and-leapmotor-formalise-battery-electric-suv-partnership"
+    },
+    {
+     "name": "electrive, Stellantis starts groundwork for Leapmotor launch in South Korea (2024.7.10)",
+     "url": "https://electrive.com/2024/07/10/stellantis-starts-groundwork-for-leapmotor-launch-in-south-korea"
+    },
+    {
+     "name": "ClubAlfa, Stellantis prepares for Leapmotor launch in South Korea (2024.7.12)",
+     "url": "https://clubalfa.it/en/stellantis-prepares-for-leapmotor-launch-in-south-korea-6512"
+    },
+    {
+     "name": "The Korea Times, Stellantis Korea to revive sales with new vehicles from Jeep, Peugeot (2026.1.23)",
+     "url": "https://www.koreatimes.co.kr/business/companies/20260123/stellantis-korea-to-revive-sales-with-new-vehicles-from-jeep-peugeot"
+    },
+    {
+     "name": "바이라인네트워크, 자동차 보안 의무화 시행 (2025.8.13)",
+     "url": "https://byline.network/2025/08/13-534/"
+    },
+    {
+     "name": "보안뉴스, 국내 자동차 사이버보안 법규 대응 가이드 ①",
+     "url": "https://m.boannews.com/html/detail.html?idx=140057"
+    },
+    {
+     "name": "사진: 위키미디어 공용 (각 사진 아래 찍은 사람·라이선스)",
+     "url": "https://commons.wikimedia.org/"
+    }
+   ],
+   "photos": "사진 9장 모두 위키미디어 공용 — 지은이·라이선스는 사진마다 적었습니다",
+   "corrections": [],
+   "seo": "립모터(Leapmotor·零跑) 스텔란티스 2023년 10월 약 15억 유로·지분 약 20%, 합작 회사 립모터 인터내셔널 스텔란티스 51%, 2024년 9월 유럽 13개국 T03(1만8,900유로·265km)·C10 판매, 2026년 상반기 유럽 5만 대 넘게, 수출 20만 대, 스페인 사라고사 B10 생산 2026년 10월, 유럽연합 관세 20.7%, 오펠 공동 개발 SUV 2028년, 2024년 29만3,724대·2025년 59만6,555대·첫 흑자·2026년 1~11월 88만4,489대, 한국 출시 발표 없음 — 중국 전기차 집중 해부 립모터 편"
   }
  ]
 }
