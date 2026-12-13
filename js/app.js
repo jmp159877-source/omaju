@@ -44,7 +44,10 @@ applySize(store.get('big', true)); $('sizer').onclick = () => { const b = !docum
 let C = DEFAULT_CONTENT;
 // 서버(Firestore)가 막히면(하루 읽기 한도 등) 새벽에 떠 둔 그날치 파일로 — 옛 기본 글이 나가지 않게 (2026-10-26)
 const remote = (await DB.loadDaily(TODAY)) || (await fetch('daily/' + TODAY + '.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null));
-if (remote) C = Object.assign({}, DEFAULT_CONTENT, remote);
+// 업데이트를 멈춘 동안(대표 2026-12-14) 오늘 파일이 없으면 가장 최근 호를 그대로 — 기본 글로 돌아가지 않게
+let last = remote;
+for (let i = 1; !last && i <= 60; i++) { const d = new Date(Date.now() + 9 * 3600e3 - i * 864e5).toISOString().slice(0, 10); last = await fetch('daily/' + d + '.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null); }
+if (last) C = Object.assign({}, DEFAULT_CONTENT, last);
 // 그해 오늘: Firestore 가 배열 안의 배열을 받지 않아 [a,b,c] 를 {"0":a,"1":b,"2":c} 로 넣는다(2026-10-28) → 여기서 되돌린다
 if (C.era && typeof C.era === 'object') for (const v of Object.values(C.era)) if (v && typeof v === 'object') for (const k of ['facts', 'songs', 'pop']) if (Array.isArray(v[k])) v[k] = v[k].map(x => (x && !Array.isArray(x) && typeof x === 'object') ? Object.keys(x).sort((a, b) => a - b).map(j => x[j]) : x);
 DB.bumpVisit(); DB.startLive();
